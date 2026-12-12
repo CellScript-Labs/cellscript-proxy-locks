@@ -16,7 +16,8 @@ are excluded from distribution here.
 New implementation, harness, tests and documentation are copyright
 (c) 2026 CellScript Grand Translation Programme contributors under
 [MIT](LICENSE). The harness adapts MIT research utilities from
-[Unique Cell](https://github.com/CellScript-Labs/cellscript-unique-cell)
+[Unique Cell](https://github.com/CellScript-Labs/cellscript-unique-cell),
+[Time Scripts](https://github.com/CellScript-Labs/cellscript-time-scripts)
 and [iCKB](https://github.com/CellScript-Labs/cellscript-ickb).
 The pinned [CellScript](https://github.com/CellScript-Labs/CellScript/tree/1f465296582894c0269e890a6fd05c8f9fc1e1b8)
 checkout supplies compiler, independent Artifact Checker and CKB-VM

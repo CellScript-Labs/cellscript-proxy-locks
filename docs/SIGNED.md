@@ -7,6 +7,9 @@ Each archive records a separate `ckb_integration_test` chain on
 [CKB f7fa443](https://github.com/nervosnetwork/ckb/tree/f7fa4436737756f97a24e254f22c13a36316ecea).
 The tested executable is CKB 0.207.0 with SHA-256
 `1324c336361f7293914cccd691ce9fe249a122b49a02800d82607a49c6f9644b`.
+Both trials deploy the pinned [Zig reference build](reference.sha256).
+Git revision `049bae1` retains the previous system-Clang receipts.
+The new code hashes required new deployments and fresh signatures.
 The runner checks its revision prefix and records the binary digest.
 It uses CellScript's local CkbDevnet and the integration genesis
 `0xb1308c5915db1ae2ed1511f83daf95224bbdef11e226d7054b5720b9efee90d5`.
@@ -61,12 +64,12 @@ cost of secp256k1 recovery.
 
 | Chain | Trial | Whole creation | Whole spend | Proxy and Type spend groups |
 | --- | --- | ---: | ---: | ---: |
-| 1f465296 | Rust | 1,703,202 | 1,868,594 | 137,725 |
-| 1f465296 | CellScript | 1,730,756 | 1,802,982 | 98,582 |
-| 1f465296 | Mixed | 1,722,651 | 1,817,206 | 105,925 |
-| c4a998a8 | Rust | 1,753,266 | 1,844,460 | 137,725 |
-| c4a998a8 | CellScript | 1,707,852 | 1,793,841 | 98,279 |
-| c4a998a8 | Mixed | 1,745,758 | 1,822,223 | 105,786 |
+| 1f465296 | Rust | 1,713,644 | 1,863,157 | 139,226 |
+| 1f465296 | CellScript | 1,705,927 | 1,828,844 | 98,582 |
+| 1f465296 | Mixed | 1,713,111 | 1,804,543 | 106,638 |
+| c4a998a8 | Rust | 1,690,343 | 1,845,390 | 139,226 |
+| c4a998a8 | CellScript | 1,698,088 | 1,809,119 | 98,279 |
+| c4a998a8 | Mixed | 1,713,075 | 1,823,317 | 106,499 |
 
 ## Reproduce
 

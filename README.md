@@ -47,7 +47,7 @@ especially the time comparison and deployment boundaries.
 
 ## Reproduce on Linux
 
-Install Git, Bash, GNU coreutils, make, tar, Clang, LLVM and a Rust host
+Use Linux x86-64 with Git, Bash, GNU coreutils, make, tar, curl, xz, Clang, LLVM and a Rust host
 build environment. The following checks pinned revisions, builds Rust
 and CellScript, runs both upstream test slots, verifies the compiler
 evidence and checks the frozen fixture and optimization reports.
@@ -57,6 +57,10 @@ rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy --t
 ./scripts/check.sh
 CARGO_BUILD_JOBS=4 CARGO_PROFILE_DEV_DEBUG=0 cargo clippy --locked --all-targets -- -D warnings
 ```
+
+The upstream guest build uses [Zig 0.14.1](scripts/zig.sh) for the C
+compiler and archiver. The script checks the downloaded archive and
+[all eight ELF digests](docs/reference.sha256) before running VM tests.
 
 Dependency checkouts live under `.deps/`. Generated artifacts and
 measurements go to `target/`. Changes to the reviewed [results](docs/results.json),

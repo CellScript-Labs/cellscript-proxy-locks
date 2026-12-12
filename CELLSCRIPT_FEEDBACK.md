@@ -50,3 +50,16 @@ transactions commit on CKB. Consider a transport-only transaction
 round trip with explicit zero coverage. Keep the existing admission
 requirement whenever a verified CellScript target is claimed.
 See [the checked roles](research/admission/evidence.json).
+
+## PX-05 · High · Host-dependent Rust reference artifacts
+
+The [Ubuntu replay](https://github.com/CellScript-Labs/cellscript-proxy-locks/actions/runs/49033047543)
+at `049bae1` produced a different frozen report digest. The CellScript
+inventory passed. Building the original code with two C compilers
+changed all eight ELF identities and seven executable sections.
+This is a reproducibility issue in the reference harness. The pinned
+[guest toolchain and individual digests](docs/VERIFICATION.md#reproducing-the-reference-build)
+fix the inputs to the comparison. Every old fixture, Rust exit and
+CellScript result was retained. A code hash change required new signed
+receipts for both compiler pins. Keep deployment results and binary
+identities together when moving a differential suite to another host.

@@ -43,19 +43,19 @@ the maximum observed stack-pointer descent in bytes.
 
 | Program | Pairs | Accepted | Different exits | Cycles | ELF bytes | Stack |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| always-success | 2 | 2 | 0 | 1,284 / 1,252 | 1,272 / 656 | 0 / 16 |
-| easy-to-discover-type | 12 | 5 | 0 | 219,737 / 84,027 | 25,640 / 3,784 | 1,008 / 3,056 |
-| input-type-proxy-lock | 12 | 5 | 7 | 218,055 / 94,571 | 25,632 / 3,264 | 1,008 / 5,136 |
-| lock-proxy-lock | 11 | 5 | 6 | 207,765 / 99,728 | 25,576 / 2,992 | 976 / 5,120 |
-| output-type-proxy-lock | 12 | 5 | 7 | 210,825 / 83,301 | 25,632 / 3,264 | 1,008 / 5,136 |
-| single-use-lock | 12 | 5 | 7 | 239,385 / 128,209 | 26,112 / 3,512 | 992 / 3,952 |
-| time-lock | 28 | 13 | 13 | 534,657 / 380,780 | 26,440 / 4,496 | 992 / 5,536 |
-| type-burn-lock | 12 | 4 | 8 | 243,485 / 109,970 | 26,104 / 3,608 | 960 / 5,152 |
+| always-success | 2 | 2 | 0 | 1,284 / 1,252 | 1,384 / 656 | 0 / 16 |
+| easy-to-discover-type | 12 | 5 | 0 | 220,754 / 84,027 | 25,800 / 3,784 | 1,008 / 3,056 |
+| input-type-proxy-lock | 12 | 5 | 7 | 222,742 / 94,571 | 25,792 / 3,264 | 1,008 / 5,136 |
+| lock-proxy-lock | 11 | 5 | 6 | 208,845 / 99,728 | 25,736 / 2,992 | 976 / 5,120 |
+| output-type-proxy-lock | 12 | 5 | 7 | 215,512 / 83,301 | 25,792 / 3,264 | 1,008 / 5,136 |
+| single-use-lock | 12 | 5 | 7 | 240,744 / 128,209 | 26,272 / 3,512 | 992 / 3,952 |
+| time-lock | 28 | 13 | 13 | 537,560 / 380,780 | 26,608 / 4,496 | 992 / 5,536 |
+| type-burn-lock | 12 | 4 | 8 | 244,902 / 109,970 | 26,264 / 3,608 | 960 / 5,152 |
 
-All 101 verdicts agree. This sample totals 1,875,193 / 981,838 group
-cycles. All eight ELFs together use 182,408 / 25,576 bytes. With one
+All 101 verdicts agree. This sample totals 1,892,343 / 981,838 group
+cycles. All eight ELFs together use 183,648 / 25,576 bytes. With one
 untyped code Cell per ELF and a 20-byte Lock argument, minimum occupied
-capacity is 182,896 / 26,064 CKB. Actual deployments may reserve more.
+capacity is 184,136 / 26,064 CKB. Actual deployments may reserve more.
 Maximum unique guest-page footprint is 573,440 / 16,384 bytes.
 This VM observer counts guest pages touched during execution. Host RSS,
 heap allocations and stack depth measure different quantities.
@@ -95,3 +95,22 @@ three Type-based scans, while adding overhead to the other three Locks.
 The shared prefix comparison avoids that branch and accepts extended
 layouts. These results characterize the selected fixtures and compiler
 pin. They are not traffic-weighted averages or a general zero-cost claim.
+
+## Reproducing the reference build
+
+The initial report in Git revision `049bae1` used local Clang 23.1.5.
+An Ubuntu runner produced a different report digest. The Makefiles use
+the host C compiler to build the guest libc in ckb-std 0.15.3. Changing
+Clang changes its ELF comment in all eight programs. Comparing the local
+build with Zig 0.14.1 also changed seven executable text sections.
+
+[The checked archive](../scripts/zig.sh) now supplies Clang 19.1.7 and the
+archiver for the RISC-V build. The wrapper preserves the original
+`rv64imc_zba_zbb_zbc_zbs` target and LP64 ABI. The script checks
+[all eight SHA-256 values](reference.sha256) before the original tests.
+Two separate source extractions with distinct Cargo home paths produced
+identical guest binaries. The rebaseline retains every normalized fixture,
+all 101 Rust exits and all CellScript measurements. The Rust ELF total
+changed from 182,408 to 183,648 bytes and its group cycle total changed
+from 1,875,193 to 1,892,343. Both [signed trials](SIGNED.md) use fresh
+deployments and signatures for these new code identities.
