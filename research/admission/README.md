@@ -44,18 +44,27 @@ dependency order, a wrong Recipe port and mixing assurance evidence.
 
 ## Reproduce
 
-Use a Git checkout containing the research compiler commit. The optional
-second checkout must contain the pinned Rust SDK. Without it, the wrapper
-fetches the SDK. The command verifies both signed archives and compares
-the freshly generated portable report to the reviewed evidence.
+From the repository root, fetch [public commit c4a998a8](https://github.com/CellScript-Labs/CellScript/commit/c4a998a866828cec0de1178e6cda8c3317b345a0)
+by its full hash. The detached checkout is independent of the current
+branch tip. The replay script fetches the pinned Rust SDK. To reuse
+a local SDK checkout containing the exact revision, pass its path as
+the second argument.
 
 ```sh
-./research/admission/replay.sh /path/to/CellScript /path/to/ckb-sdk-rust
-CKB_BIN=/absolute/path/to/ckb ./scripts/node.sh --admission
+pin=$(cat research/admission/compiler.rev)
+compiler="$PWD/.deps/CellScript-$pin"
+git init --quiet "$compiler"
+git -C "$compiler" fetch --depth=1 --no-tags https://github.com/CellScript-Labs/CellScript.git "$pin"
+git -C "$compiler" checkout --quiet --detach "$pin"
+test "$(git -C "$compiler" rev-parse HEAD)" = "$pin"
+./research/admission/replay.sh "$compiler"
 ```
 
 The pinned archives are extracted into `target/admission-deps`. Generated
 artifacts, manifests and full admission inputs go to
-`target/admission-review`. The second command starts an optional fresh
-research chain. Key generation and signed transaction identifiers change
-on each new trial. Ordinary CI uses the independent public baseline.
+`target/admission-review`. Ordinary CI uses the independent
+public baseline.
+
+For an optional fresh chain, run `./scripts/node.sh --admission` after
+replay with the [node prerequisites](../../docs/SIGNED.md). The driver
+creates fresh keys and records new transaction identifiers.

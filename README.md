@@ -78,4 +78,5 @@ signature. [Signed evidence](docs/SIGNED.md) covers the public compiler
 and the separately deployed research build. Both assurance modes at
 `c4a998a8` reconstructed the complete signed bytes in all four native
 and mixed transactions. See [Recipe and ProtocolBundle](research/admission/README.md)
-for the admission boundary, controls and reproducible commands.
+for the admission boundary, controls and a checkout example using the
+full public compiler commit hash.
