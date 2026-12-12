@@ -63,3 +63,15 @@ measurements go to `target/`. Changes to the reviewed [results](docs/results.jso
 [controls](docs/controls.json) or [compiler inventory](docs/compiler.json)
 fail verification. See the [feedback register](CELLSCRIPT_FEEDBACK.md)
 for limits and proposed follow-ups.
+
+## Signed transactions and composition
+
+Two disposable local CKB chains each committed three signed creations
+and three signed spends. Each chain rejected 15 additional dry-run
+controls. The mixed spend combines three Rust Locks with three
+CellScript Locks and two CellScript Type groups under one secp256k1
+signature. [Signed evidence](docs/SIGNED.md) covers the public compiler
+and the separately deployed research build. Both assurance modes at
+`c4a998a8` reconstructed the complete signed bytes in all four native
+and mixed transactions. See [Recipe and ProtocolBundle](research/admission/README.md)
+for the admission boundary, controls and reproducible commands.

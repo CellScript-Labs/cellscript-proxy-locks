@@ -38,3 +38,15 @@ explicit indexed raw reader or a quick-fix that distinguishes untyped
 and typed input views. The working entry retains the indexed reader.
 The partial ordering of the upstream Rust Since comparison is a
 separate protocol decision, documented in [verification](docs/VERIFICATION.md).
+
+## PX-04 · Low · External-only transaction boundary
+
+At [c4a998a8](research/admission/compiler.rev) run
+`./research/admission/replay.sh /path/to/CellScript /path/to/ckb-sdk-rust`.
+Both modes reconstruct native and mixed transactions, including a
+seven-input spend with one witness. For the two fully external controls
+they require at least one CellScript artifact, although those exact
+transactions commit on CKB. Consider a transport-only transaction
+round trip with explicit zero coverage. Keep the existing admission
+requirement whenever a verified CellScript target is claimed.
+See [the checked roles](research/admission/evidence.json).
