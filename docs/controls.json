@@ -1,0 +1,1027 @@
+{
+  "exact-32-specialization": {
+    "input-type-proxy-lock": {
+      "elf_bytes": 3952,
+      "elf_sha256": "1f4255b9272fde22bd6d8b9006ede664c1387f18e327e8b192691c0fd3421dd1",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 9129,
+          "stack": 5408
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 9129,
+          "stack": 5408
+        },
+        {
+          "case": "args-0",
+          "cycles": 2056,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 2056,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 11596,
+          "stack": 5280
+        },
+        {
+          "case": "args-4097",
+          "cycles": 11652,
+          "stack": 5280
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 8625,
+          "stack": 5408
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 8865,
+          "stack": 5408
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 9121,
+          "stack": 5408
+        },
+        {
+          "case": "absent",
+          "cycles": 4938,
+          "stack": 3872
+        },
+        {
+          "case": "both-sides",
+          "cycles": 9129,
+          "stack": 5408
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 4938,
+          "stack": 3872
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    },
+    "lock-proxy-lock": {
+      "elf_bytes": 3680,
+      "elf_sha256": "ca5d186d7ca5e0595285670ffa4be847134183375386714d6b0106443f57229d",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 11581,
+          "stack": 5392
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 11581,
+          "stack": 5392
+        },
+        {
+          "case": "args-0",
+          "cycles": 1988,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 1988,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 12759,
+          "stack": 5264
+        },
+        {
+          "case": "args-4097",
+          "cycles": 12815,
+          "stack": 5264
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 11074,
+          "stack": 5392
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 11314,
+          "stack": 5392
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 11570,
+          "stack": 5392
+        },
+        {
+          "case": "owner-absent",
+          "cycles": 11074,
+          "stack": 5392
+        },
+        {
+          "case": "two-group-inputs",
+          "cycles": 15818,
+          "stack": 5392
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    },
+    "output-type-proxy-lock": {
+      "elf_bytes": 3952,
+      "elf_sha256": "1a8d64c0760814c9489d646e59dbc47ee8464b539fa8eac140dee0bfbd9ac359",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 8002,
+          "stack": 5408
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 8002,
+          "stack": 5408
+        },
+        {
+          "case": "args-0",
+          "cycles": 2056,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 2056,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 10469,
+          "stack": 5280
+        },
+        {
+          "case": "args-4097",
+          "cycles": 10525,
+          "stack": 5280
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 7498,
+          "stack": 5408
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 7738,
+          "stack": 5408
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 7994,
+          "stack": 5408
+        },
+        {
+          "case": "absent",
+          "cycles": 3811,
+          "stack": 3872
+        },
+        {
+          "case": "both-sides",
+          "cycles": 8002,
+          "stack": 5408
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 3811,
+          "stack": 3872
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    },
+    "single-use-lock": {
+      "elf_bytes": 4200,
+      "elf_sha256": "fef04a784cdbf25a0a6de0b9d06b443d7a476fdc9dac038ee731eebb5b327533",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 14934,
+          "stack": 4096
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 14934,
+          "stack": 4096
+        },
+        {
+          "case": "args-0",
+          "cycles": 2118,
+          "stack": 2656
+        },
+        {
+          "case": "args-35",
+          "cycles": 2118,
+          "stack": 2656
+        },
+        {
+          "case": "args-37",
+          "cycles": 14936,
+          "stack": 4096
+        },
+        {
+          "case": "args-4097",
+          "cycles": 15246,
+          "stack": 4096
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 11291,
+          "stack": 4096
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 13046,
+          "stack": 4096
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 14918,
+          "stack": 4096
+        },
+        {
+          "case": "index-low",
+          "cycles": 8211,
+          "stack": 3904
+        },
+        {
+          "case": "index-high",
+          "cycles": 8211,
+          "stack": 3904
+        },
+        {
+          "case": "other-since",
+          "cycles": 14934,
+          "stack": 4096
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    },
+    "time-lock": {
+      "elf_bytes": 5184,
+      "elf_sha256": "765ce35b91dc6773fe88e56d1918838bccb6ea433f366007f796907e4dcb05af",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 16462,
+          "stack": 5680
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 16462,
+          "stack": 5680
+        },
+        {
+          "case": "args-0",
+          "cycles": 2364,
+          "stack": 2944
+        },
+        {
+          "case": "args-39",
+          "cycles": 2364,
+          "stack": 2944
+        },
+        {
+          "case": "args-41",
+          "cycles": 16463,
+          "stack": 5680
+        },
+        {
+          "case": "args-4097",
+          "cycles": 16517,
+          "stack": 5680
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 9491,
+          "stack": 5680
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 11246,
+          "stack": 5680
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 13118,
+          "stack": 5680
+        },
+        {
+          "case": "owner-absent",
+          "cycles": 9491,
+          "stack": 5680
+        },
+        {
+          "case": "owner-before-time",
+          "cycles": 9491,
+          "stack": 5680
+        },
+        {
+          "case": "early",
+          "cycles": 16426,
+          "stack": 5680
+        },
+        {
+          "case": "above",
+          "cycles": 16462,
+          "stack": 5680
+        },
+        {
+          "case": "second-early",
+          "cycles": 20979,
+          "stack": 5680
+        },
+        {
+          "case": "first-early",
+          "cycles": 19913,
+          "stack": 5680
+        },
+        {
+          "case": "two-mature",
+          "cycles": 21015,
+          "stack": 5680
+        },
+        {
+          "case": "relative-before",
+          "cycles": 16426,
+          "stack": 5680
+        },
+        {
+          "case": "relative-equal",
+          "cycles": 16462,
+          "stack": 5680
+        },
+        {
+          "case": "timestamp-before",
+          "cycles": 16454,
+          "stack": 5680
+        },
+        {
+          "case": "timestamp-above",
+          "cycles": 16490,
+          "stack": 5680
+        },
+        {
+          "case": "relative-absolute",
+          "cycles": 16188,
+          "stack": 5680
+        },
+        {
+          "case": "different-metrics",
+          "cycles": 16382,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-number",
+          "cycles": 16720,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-before",
+          "cycles": 16800,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-above",
+          "cycles": 16836,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-equal",
+          "cycles": 16836,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-zero-length",
+          "cycles": 16845,
+          "stack": 5680
+        },
+        {
+          "case": "epoch-fraction-max",
+          "cycles": 16800,
+          "stack": 5680
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    },
+    "type-burn-lock": {
+      "elf_bytes": 4296,
+      "elf_sha256": "b51087c58440c8d895f1266afb58c03d8c7c1c6564cd3c1d4bd15af4499f1a7b",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 10992,
+          "stack": 5424
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 10992,
+          "stack": 5424
+        },
+        {
+          "case": "args-0",
+          "cycles": 2142,
+          "stack": 2544
+        },
+        {
+          "case": "args-31",
+          "cycles": 2142,
+          "stack": 2544
+        },
+        {
+          "case": "args-33",
+          "cycles": 13459,
+          "stack": 5296
+        },
+        {
+          "case": "args-4097",
+          "cycles": 13515,
+          "stack": 5296
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 8723,
+          "stack": 5424
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 8963,
+          "stack": 5424
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 9219,
+          "stack": 5424
+        },
+        {
+          "case": "absent",
+          "cycles": 5036,
+          "stack": 3888
+        },
+        {
+          "case": "both-sides",
+          "cycles": 15142,
+          "stack": 5424
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 5036,
+          "stack": 3888
+        }
+      ],
+      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+    }
+  },
+  "without-inlining": {
+    "easy-to-discover-type": {
+      "elf_bytes": 3784,
+      "elf_sha256": "4a1590ca2ea9e27208bdaf254c9985fc5aef550aabdc04a8599b72c01c68974d",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 9137,
+          "stack": 3056
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 9137,
+          "stack": 3056
+        },
+        {
+          "case": "args-0",
+          "cycles": 3727,
+          "stack": 2960
+        },
+        {
+          "case": "args-31",
+          "cycles": 3727,
+          "stack": 2960
+        },
+        {
+          "case": "args-33",
+          "cycles": 11609,
+          "stack": 2960
+        },
+        {
+          "case": "args-4097",
+          "cycles": 11665,
+          "stack": 2960
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 6795,
+          "stack": 3056
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 7035,
+          "stack": 3056
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 7291,
+          "stack": 3056
+        },
+        {
+          "case": "mismatched-second-output",
+          "cycles": 8621,
+          "stack": 3056
+        },
+        {
+          "case": "destroy",
+          "cycles": 2640,
+          "stack": 2960
+        },
+        {
+          "case": "destroy-bad-prefix",
+          "cycles": 2643,
+          "stack": 2960
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "input-type-proxy-lock": {
+      "elf_bytes": 3264,
+      "elf_sha256": "ec2bff7db4b37faf1d7d008c996e89364ab0c03078cae212c28e52d8b0edc5e5",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 10845,
+          "stack": 5136
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 10845,
+          "stack": 5136
+        },
+        {
+          "case": "args-0",
+          "cycles": 1884,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 1884,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 10846,
+          "stack": 5136
+        },
+        {
+          "case": "args-4097",
+          "cycles": 10902,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 7202,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 8957,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 10829,
+          "stack": 5136
+        },
+        {
+          "case": "absent",
+          "cycles": 4766,
+          "stack": 3872
+        },
+        {
+          "case": "both-sides",
+          "cycles": 10845,
+          "stack": 5136
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 4766,
+          "stack": 3872
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "lock-proxy-lock": {
+      "elf_bytes": 2992,
+      "elf_sha256": "bc76689bbbdd8cff7ab1ce2609d1033e72ce7035a8035b6d24a782f1ae788640",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 11430,
+          "stack": 5120
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 11430,
+          "stack": 5120
+        },
+        {
+          "case": "args-0",
+          "cycles": 1816,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 1816,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 11431,
+          "stack": 5120
+        },
+        {
+          "case": "args-4097",
+          "cycles": 11487,
+          "stack": 5120
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 7784,
+          "stack": 5120
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 9539,
+          "stack": 5120
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 11411,
+          "stack": 5120
+        },
+        {
+          "case": "owner-absent",
+          "cycles": 7784,
+          "stack": 5120
+        },
+        {
+          "case": "two-group-inputs",
+          "cycles": 13800,
+          "stack": 5120
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "output-type-proxy-lock": {
+      "elf_bytes": 3264,
+      "elf_sha256": "2169307a57284fea2e45d251cf3f47e6f4569b7fcbfe02029a447cfd36812767",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 9718,
+          "stack": 5136
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 9718,
+          "stack": 5136
+        },
+        {
+          "case": "args-0",
+          "cycles": 1884,
+          "stack": 2528
+        },
+        {
+          "case": "args-31",
+          "cycles": 1884,
+          "stack": 2528
+        },
+        {
+          "case": "args-33",
+          "cycles": 9719,
+          "stack": 5136
+        },
+        {
+          "case": "args-4097",
+          "cycles": 9775,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 6075,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 7830,
+          "stack": 5136
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 9702,
+          "stack": 5136
+        },
+        {
+          "case": "absent",
+          "cycles": 3639,
+          "stack": 3872
+        },
+        {
+          "case": "both-sides",
+          "cycles": 9718,
+          "stack": 5136
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 3639,
+          "stack": 3872
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "single-use-lock": {
+      "elf_bytes": 3512,
+      "elf_sha256": "7e774ab4b6cdf681eb54949b48d1b40ce4e6e57265e98544ff1914adddca0994",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 14184,
+          "stack": 3952
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 14184,
+          "stack": 3952
+        },
+        {
+          "case": "args-0",
+          "cycles": 1946,
+          "stack": 2656
+        },
+        {
+          "case": "args-35",
+          "cycles": 1946,
+          "stack": 2656
+        },
+        {
+          "case": "args-37",
+          "cycles": 14186,
+          "stack": 3952
+        },
+        {
+          "case": "args-4097",
+          "cycles": 14496,
+          "stack": 3952
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 10541,
+          "stack": 3952
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 12296,
+          "stack": 3952
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 14168,
+          "stack": 3952
+        },
+        {
+          "case": "index-low",
+          "cycles": 8039,
+          "stack": 3904
+        },
+        {
+          "case": "index-high",
+          "cycles": 8039,
+          "stack": 3904
+        },
+        {
+          "case": "other-since",
+          "cycles": 14184,
+          "stack": 3952
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "time-lock": {
+      "elf_bytes": 4600,
+      "elf_sha256": "3782fd1d924b01dd04bce6332a3923907c37381c0ad7b35024f2c934e80480a2",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 15187,
+          "stack": 5200
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 15187,
+          "stack": 5200
+        },
+        {
+          "case": "args-0",
+          "cycles": 2218,
+          "stack": 2608
+        },
+        {
+          "case": "args-39",
+          "cycles": 2218,
+          "stack": 2608
+        },
+        {
+          "case": "args-41",
+          "cycles": 15188,
+          "stack": 5200
+        },
+        {
+          "case": "args-4097",
+          "cycles": 15242,
+          "stack": 5200
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 8189,
+          "stack": 5200
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 9944,
+          "stack": 5200
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 11816,
+          "stack": 5200
+        },
+        {
+          "case": "owner-absent",
+          "cycles": 8189,
+          "stack": 5200
+        },
+        {
+          "case": "owner-before-time",
+          "cycles": 8189,
+          "stack": 5200
+        },
+        {
+          "case": "early",
+          "cycles": 15154,
+          "stack": 5200
+        },
+        {
+          "case": "above",
+          "cycles": 15187,
+          "stack": 5200
+        },
+        {
+          "case": "second-early",
+          "cycles": 19156,
+          "stack": 5200
+        },
+        {
+          "case": "first-early",
+          "cycles": 18063,
+          "stack": 5200
+        },
+        {
+          "case": "two-mature",
+          "cycles": 19189,
+          "stack": 5200
+        },
+        {
+          "case": "relative-before",
+          "cycles": 15154,
+          "stack": 5200
+        },
+        {
+          "case": "relative-equal",
+          "cycles": 15187,
+          "stack": 5200
+        },
+        {
+          "case": "timestamp-before",
+          "cycles": 15182,
+          "stack": 5200
+        },
+        {
+          "case": "timestamp-above",
+          "cycles": 15215,
+          "stack": 5200
+        },
+        {
+          "case": "relative-absolute",
+          "cycles": 14906,
+          "stack": 5200
+        },
+        {
+          "case": "different-metrics",
+          "cycles": 15103,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-number",
+          "cycles": 15351,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-before",
+          "cycles": 15551,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-above",
+          "cycles": 15584,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-equal",
+          "cycles": 15584,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-zero-length",
+          "cycles": 15593,
+          "stack": 5200
+        },
+        {
+          "case": "epoch-fraction-max",
+          "cycles": 15551,
+          "stack": 5200
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    },
+    "type-burn-lock": {
+      "elf_bytes": 3608,
+      "elf_sha256": "3dde5d881d62f826a48b5cee332354bfabfd33a8439e5394a4b793431b1a9f4a",
+      "rows": [
+        {
+          "case": "matched",
+          "cycles": 12708,
+          "stack": 5152
+        },
+        {
+          "case": "opaque-witnesses",
+          "cycles": 12708,
+          "stack": 5152
+        },
+        {
+          "case": "args-0",
+          "cycles": 1970,
+          "stack": 2544
+        },
+        {
+          "case": "args-31",
+          "cycles": 1970,
+          "stack": 2544
+        },
+        {
+          "case": "args-33",
+          "cycles": 12709,
+          "stack": 5152
+        },
+        {
+          "case": "args-4097",
+          "cycles": 12765,
+          "stack": 5152
+        },
+        {
+          "case": "corrupt-0",
+          "cycles": 7300,
+          "stack": 5152
+        },
+        {
+          "case": "corrupt-15",
+          "cycles": 9055,
+          "stack": 5152
+        },
+        {
+          "case": "corrupt-31",
+          "cycles": 10927,
+          "stack": 5152
+        },
+        {
+          "case": "absent",
+          "cycles": 4864,
+          "stack": 3888
+        },
+        {
+          "case": "both-sides",
+          "cycles": 18130,
+          "stack": 5152
+        },
+        {
+          "case": "wrong-side",
+          "cycles": 4864,
+          "stack": 3888
+        }
+      ],
+      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+    }
+  }
+}

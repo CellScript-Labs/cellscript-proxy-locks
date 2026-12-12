@@ -1,0 +1,518 @@
+{
+  "always-success": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [],
+    "effects": {
+      "context_reads": [],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 656,
+    "elf_sha256": "56dacfb7724d435793ff1122df48c2f0f900f10af6cb6eb320ea21888952f773",
+    "entry": "test_only",
+    "proof_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "proof_records": 0,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "easy-to-discover-type": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-consensus-data-hash-field",
+      "ckb-script-args-read",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-output:GroupOutput#0",
+      "cell-source-count:SourceView#0",
+      "source-group-input:GroupInput#0",
+      "cell-type-script-size:SourceView#0",
+      "cell-data-hash-field:SourceView#0",
+      "cell-type-script-args32-read:SourceView#0",
+      "cell-type-script-byte:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "group-output"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 3784,
+    "elf_sha256": "4a1590ca2ea9e27208bdaf254c9985fc5aef550aabdc04a8599b72c01c68974d",
+    "entry": "discover",
+    "proof_plan_sha256": "1e8e96962a375ef5e507698528a7c7933f964972776bab4f368083dc9efd75ac",
+    "proof_records": 12,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "input-type-proxy-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "cell-type-presence:SourceView#0",
+      "cell-type-hash-read:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "input"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 3264,
+    "elf_sha256": "ec2bff7db4b37faf1d7d008c996e89364ab0c03078cae212c28e52d8b0edc5e5",
+    "entry": "input_type_proxy",
+    "proof_plan_sha256": "6705677fb8b2b6f2ca147f7dcd5e4f3a1630cdb45dc4a66c4ca5a042cd351f4a",
+    "proof_records": 17,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "lock-proxy-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "cell-lock-hash-read:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "input"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 2992,
+    "elf_sha256": "bc76689bbbdd8cff7ab1ce2609d1033e72ce7035a8035b6d24a782f1ae788640",
+    "entry": "lock_proxy",
+    "proof_plan_sha256": "04972408f0167034fdda78ac667e70260b727d94dcd68a7d441b274b07bf32a1",
+    "proof_records": 16,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "output-type-proxy-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-output:Output#0",
+      "cell-source-count:SourceView#0",
+      "cell-type-presence:SourceView#0",
+      "cell-type-hash-read:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "output"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 3264,
+    "elf_sha256": "2169307a57284fea2e45d251cf3f47e6f4569b7fcbfe02029a447cfd36812767",
+    "entry": "output_type_proxy",
+    "proof_plan_sha256": "dc630b165b8dfccd721e4f8a3eb4ef03dd581daf8809f2d911f55c9ce3be9193",
+    "proof_records": 17,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "single-use-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-input-out-point",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "input-out-point-index:SourceView#0",
+      "input-out-point-tx-hash-read:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "out-point",
+          "source": {
+            "kind": "input"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 3512,
+    "elf_sha256": "7e774ab4b6cdf681eb54949b48d1b40ce4e6e57265e98544ff1914adddca0994",
+    "entry": "single_use",
+    "proof_plan_sha256": "9a8be61814b1e3586da414af26d825e6112dac3d2ec7a86acf77800cf0d91b9d",
+    "proof_records": 20,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "time-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-input-since",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "cell-source-count:SourceView#0",
+      "input-since-at:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "cell-lock-hash-read:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "since",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "input"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 4496,
+    "elf_sha256": "2f5b7db2feaef4e7e4410d9d6dd274377d37e29549237525e16753830d7d3711",
+    "entry": "time_lock",
+    "proof_plan_sha256": "1c6164b0de80d1cf2be048a947ef59f8726101dc7decd084977da63cf1676e16",
+    "proof_records": 24,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  },
+  "type-burn-lock": {
+    "checker": {
+      "binding": "verified",
+      "chain_evidence": "not-provided",
+      "ckb_vm_evidence": "not-executed",
+      "lowering_record": "verified",
+      "structural": "verified",
+      "typed_semantics": "verified",
+      "version": "0.33.0-alpha.2"
+    },
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "covered_runtime_features": [
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-size:SourceView#0",
+      "ckb-serialized-script-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-group-input:GroupInput#0",
+      "cell-lock-script-byte:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "cell-type-presence:SourceView#0",
+      "cell-type-hash-read:SourceView#0",
+      "ckb-script-ref-read",
+      "ckb-source-cell-fields",
+      "ckb-source-view",
+      "source-output:Output#0",
+      "cell-source-count:SourceView#0",
+      "cell-type-presence:SourceView#0",
+      "cell-type-hash-read:SourceView#0"
+    ],
+    "effects": {
+      "context_reads": [
+        {
+          "access": "lock-script",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "output"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 3608,
+    "elf_sha256": "3dde5d881d62f826a48b5cee332354bfabfd33a8439e5394a4b793431b1a9f4a",
+    "entry": "type_burn",
+    "proof_plan_sha256": "ec7530bd589275f88ef6a9fc4101bede187e8f688b94403a75c3cfd0cf34bb13",
+    "proof_records": 24,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "strict_issues": 0,
+    "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
+  }
+}

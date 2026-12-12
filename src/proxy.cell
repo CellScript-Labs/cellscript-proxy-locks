@@ -1,0 +1,159 @@
+// SPDX-License-Identifier: MIT
+module proxy_locks::proxy;
+
+// Each Lock names the first 32 bytes of its Script args. Extra bytes are
+// permitted. Compare only this prefix, including in the extended layouts.
+private const ARGS: u64 = 53;
+
+private fn owner_is(candidate: Hash) -> bool {
+    let proxy = source::group_input(0);
+    let bytes = candidate.0;
+    for i in 0..32 {
+        if ckb::cell_lock_u8(proxy, ARGS + i) != bytes[i] as u64 { return false; }
+    }
+    return true;
+}
+
+private fn owner_lock() -> bool {
+    let count = ckb::cell_count(source::input(0));
+    for i in 0..count {
+        if owner_is(ckb::cell_lock_hash(source::input(i))) { return true; }
+    }
+    return false;
+}
+
+private fn owner_input_type() -> bool {
+    let count = ckb::cell_count(source::input(0));
+    for i in 0..count {
+        let cell = source::input(i);
+        if ckb::cell_has_type(cell) && owner_is(ckb::cell_type_hash(cell)) { return true; }
+    }
+    return false;
+}
+
+private fn owner_output_type() -> bool {
+    let count = ckb::cell_count(source::output(0));
+    for i in 0..count {
+        let cell = source::output(i);
+        if ckb::cell_has_type(cell) && owner_is(ckb::cell_type_hash(cell)) { return true; }
+    }
+    return false;
+}
+
+public lock lock_proxy() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 32;
+    owner_lock()
+}
+
+public lock input_type_proxy() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 32;
+    owner_input_type()
+}
+
+public lock output_type_proxy() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 32;
+    owner_output_type()
+}
+
+public lock type_burn() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 32;
+    owner_input_type() && !owner_output_type()
+}
+
+// Little-endian u32 index or u64 Since following the initial hash.
+private fn trailing_number(width: u64) -> u64 {
+    let mut n: u64 = 0;
+    for i in 0..width {
+        n = n * 256 + ckb::cell_lock_u8(source::group_input(0), ARGS + 31 + width - i);
+    }
+    return n;
+}
+
+public lock single_use() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 36;
+    let index = trailing_number(4);
+    let count = ckb::cell_count(source::input(0));
+    for i in 0..count {
+        let cell = source::input(i);
+        if ckb::input_out_point_index(cell) as u64 == index && owner_is(ckb::input_out_point_tx_hash(cell)) {
+            return true;
+        }
+    }
+    false
+}
+
+// Match ckb-std 0.15.3 Since::lt, including its partial ordering.
+// A zero-length epoch fraction is normalized to 0/1.
+private const NUMBER_RANGE: u64 = 16777216;
+private const LENGTH_UNIT: u64 = 1099511627776;
+private const VALUE_RANGE: u64 = 72057594037927936;
+private const METRIC_UNIT: u64 = 2305843009213693952;
+
+private fn epoch_earlier(a: u64, b: u64) -> bool {
+    if a % NUMBER_RANGE != b % NUMBER_RANGE {
+        return a % NUMBER_RANGE < b % NUMBER_RANGE;
+    }
+    let mut a_length = a / LENGTH_UNIT;
+    let mut b_length = b / LENGTH_UNIT;
+    let mut a_index = a / NUMBER_RANGE % 65536;
+    let mut b_index = b / NUMBER_RANGE % 65536;
+    if a_length == 0 { a_length = 1; a_index = 0; }
+    if b_length == 0 { b_length = 1; b_index = 0; }
+    return a_index * b_length < b_index * a_length;
+}
+
+private fn reject_time(actual: u64, minimum: u64) -> bool {
+    let kind = actual / METRIC_UNIT;
+    let other = minimum / METRIC_UNIT;
+    if kind / 4 != other / 4 { return false; }
+    let a = actual % VALUE_RANGE;
+    let b = minimum % VALUE_RANGE;
+    // The Rust release checks overflow when extracting millisecond values.
+    if kind % 4 == 2 && a > 18446744073709551 { return true; }
+    if other % 4 == 2 && b > 18446744073709551 { return true; }
+    if kind != other || kind % 4 == 3 { return false; }
+    if kind % 4 == 1 { return epoch_earlier(a, b); }
+    return a < b;
+}
+
+public lock time_lock() {
+    require ckb::cell_lock_size(source::group_input(0)) >= ARGS + 40;
+    require owner_lock();
+    let minimum = trailing_number(8);
+    let count = ckb::cell_count(source::group_input(0));
+    for i in 0..count {
+        if reject_time(ckb::input_since_at(source::group_input(i)), minimum) { return false; }
+    }
+    true
+}
+
+// This Type checks only outputs in its own Script group. A destruction
+// still requires a well-formed Script prefix on the group's input.
+public action discover() -> u64 {
+    let copies = ckb::cell_count(source::group_output(0));
+    if copies == 0 {
+        if ckb::cell_type_size(source::group_input(0)) < ARGS + 32 { return 5; }
+        return 0;
+    }
+    let first = source::group_output(0);
+    let size = ckb::cell_type_size(first);
+    if size < ARGS + 32 { return 5; }
+    let expected = ckb::cell_data_hash_field(first);
+    if size == ARGS + 32 {
+        if Hash::from_bytes(ckb::cell_type_args32(first)) != expected { return 6; }
+    } else {
+        let raw = expected.0;
+        for i in 0..32 {
+            if ckb::cell_type_u8(first, ARGS + i) != raw[i] as u64 { return 6; }
+        }
+    }
+    for i in 1..copies {
+        if ckb::cell_data_hash_field(source::group_output(i)) != expected { return 6; }
+    }
+    return 0;
+}
+
+// Upstream fixture utility. Never use this Lock to protect value.
+public lock test_only() {
+    true
+}

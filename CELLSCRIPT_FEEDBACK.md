@@ -1,0 +1,40 @@
+# CellScript feedback register
+
+All findings below concern [1f465296](compiler.rev). Reproduce with
+`./scripts/check.sh`. The pinned compiler remains unmodified.
+
+## PX-01 · Medium · Runtime rejection identity
+
+[Cases](docs/results.json) with a missing owner, truncated arguments
+or an early time group input should preserve the verdict. All 101 pairs
+do. For integrations that decode Rust exit values, 48 of 57 rejected
+pairs have a different exit code. For example, time-lock `early`
+returns Rust 6 and native Lock 5. A short proxy hash returns Rust 4
+and native Lock 5. Keep default Boolean authorization and offer the
+[opt-in Failure ABI](https://github.com/CellScript-Labs/CellScript/issues/143)
+for clients that require historical error numbers.
+
+## PX-02 · Medium · Stack cost of shared prefix checks
+
+The [time-lock](src/proxy.cell) `matched` fixture uses 5,536 stack bytes
+against 992 in Rust. The largest total touched-page footprint falls
+substantially even though stack depth rises. [Disabling inlining](docs/controls.json)
+saves 336 stack bytes for this entry and adds 104 ELF bytes. A repeated
+exact-size fast path adds 688 bytes per Lock. A generic, bounded
+non-terminating Script argument prefix comparison and stack-aware
+inlining would help. For the owner scan, a mismatching candidate must
+allow the next input to be tested. An asserting prefix helper would stop
+the scan too soon.
+
+## PX-03 · Medium · W3012 on untyped group views
+
+In time-lock replace `ckb::input_since_at(source::group_input(i))`
+with the mechanical recommendation
+`ckb::since_to_raw((source::group_input(i)).since)`. The latter reports
+`type 'U64' does not support field access`. The migration should retain
+the untyped position and source kind. This protocol accepts arbitrary
+Cell data, so a typed data schema cannot be inferred. Consider an
+explicit indexed raw reader or a quick-fix that distinguishes untyped
+and typed input views. The working entry retains the indexed reader.
+The partial ordering of the upstream Rust Since comparison is a
+separate protocol decision, documented in [verification](docs/VERIFICATION.md).
