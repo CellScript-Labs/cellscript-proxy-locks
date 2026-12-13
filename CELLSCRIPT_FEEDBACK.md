@@ -1,5 +1,9 @@
 # CellScript feedback register
 
+## Authoring v16 · Migration evidence
+
+All 8 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
+
 All findings below concern [1f465296](compiler.rev). Reproduce with
 `./scripts/check.sh`. The pinned compiler remains unmodified.
 
