@@ -71,3 +71,11 @@ identities together when moving a differential suite to another host.
 ## 0.40 deployment identity · High for deployed clients · b52e7e278
 
 Run [the signed comparison](research/current/) against the previous admission study. Rebuilding the same source changes the identity of 7 programs. Keep the old dependencies available to spend existing Cells. A fresh deployment needs its own builders and signatures. Each assurance mode rebuilt 4 signed transactions exactly. The 7 ELF files shrank in total by 432 bytes. The measured effects, proof counts and admission outcomes agree. No in-place migration is claimed.
+
+## Frozen source and SDK replay at 48f9aa41b
+
+The [dual-mode replay](research/dual-sdk/) fixes each package to
+the same source closure as the signed artifact. A lock for the earlier
+source failed with E2610. Regenerating the dependency-free locks once
+and verifying the resulting ELF and metadata in both modes allows
+reproduction without changing the earlier evidence.
