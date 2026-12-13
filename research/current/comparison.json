@@ -1,0 +1,63 @@
+{
+  "programs": [
+    {
+      "name": "easy-to-discover-type",
+      "previous_bytes": 3784,
+      "current_bytes": 3712,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 14
+    },
+    {
+      "name": "input-type-proxy-lock",
+      "previous_bytes": 3208,
+      "current_bytes": 3136,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 12
+    },
+    {
+      "name": "lock-proxy-lock",
+      "previous_bytes": 2944,
+      "current_bytes": 2872,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 11
+    },
+    {
+      "name": "output-type-proxy-lock",
+      "previous_bytes": 3208,
+      "current_bytes": 3136,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 12
+    },
+    {
+      "name": "single-use-lock",
+      "previous_bytes": 3432,
+      "current_bytes": 3360,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 12
+    },
+    {
+      "name": "time-lock",
+      "previous_bytes": 4376,
+      "current_bytes": 4376,
+      "delta": 0,
+      "same_elf": false,
+      "proof_records": 14
+    },
+    {
+      "name": "type-burn-lock",
+      "previous_bytes": 3544,
+      "current_bytes": 3472,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 18
+    }
+  ],
+  "transactions": 6,
+  "admitted_per_mode": 4,
+  "outside_admission": 2
+}

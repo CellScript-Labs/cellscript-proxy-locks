@@ -1,0 +1,1368 @@
+{
+  "artifacts": {
+    "easy-to-discover-type": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "group-output"
+            }
+          },
+          {
+            "access": "cell-data",
+            "source": {
+              "kind": "group-output"
+            }
+          },
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "group-output"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 3712,
+      "elf_sha256": "0x8dfa5377cf9c95bd2b7cc6692afc9501c3aea6260fd0f1c84a531d6eb8c3174e",
+      "proof_records": 14,
+      "public_sha256": "0x4a1590ca2ea9e27208bdaf254c9985fc5aef550aabdc04a8599b72c01c68974d",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "input-type-proxy-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "input"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 3136,
+      "elf_sha256": "0xfd0c5180e0736bdbb4a36bb3bc517e3bfd24ae8faa21d1858a19979039a4e89b",
+      "proof_records": 12,
+      "public_sha256": "0xec2bff7db4b37faf1d7d008c996e89364ab0c03078cae212c28e52d8b0edc5e5",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "lock-proxy-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "input"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 2872,
+      "elf_sha256": "0x5fa4d0525fac45398cbf5a57233c0967ba9dc75ee482fe1c879d822952be1202",
+      "proof_records": 11,
+      "public_sha256": "0xbc76689bbbdd8cff7ab1ce2609d1033e72ce7035a8035b6d24a782f1ae788640",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "output-type-proxy-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "output"
+            }
+          },
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "output"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 3136,
+      "elf_sha256": "0xed4a56828566633c4db752e1272adfa3c70aac32a89c15a00d92c69203032c02",
+      "proof_records": 12,
+      "public_sha256": "0x2169307a57284fea2e45d251cf3f47e6f4569b7fcbfe02029a447cfd36812767",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "single-use-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "out-point",
+            "source": {
+              "kind": "input"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 3360,
+      "elf_sha256": "0x05e1366adbc5cdc7687721e3bdbc47d128708e751ce3b7112e1d8f31e86ac2f5",
+      "proof_records": 12,
+      "public_sha256": "0x7e774ab4b6cdf681eb54949b48d1b40ce4e6e57265e98544ff1914adddca0994",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "time-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "since",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "input"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 4376,
+      "elf_sha256": "0xf864e9c478e3a74dffa86dcb55fc0e713f5f5ba1b04a442e5fee0ee381b0787e",
+      "proof_records": 14,
+      "public_sha256": "0x2f5b7db2feaef4e7e4410d9d6dd274377d37e29549237525e16753830d7d3711",
+      "same_elf": false,
+      "strict_issues": 0
+    },
+    "type-burn-lock": {
+      "effects": {
+        "context_reads": [
+          {
+            "access": "lock-script",
+            "source": {
+              "kind": "group-input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "input"
+            }
+          },
+          {
+            "access": "cardinality",
+            "source": {
+              "kind": "output"
+            }
+          },
+          {
+            "access": "type-script",
+            "source": {
+              "kind": "output"
+            }
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": []
+      },
+      "elf_bytes": 3472,
+      "elf_sha256": "0x124d4f19107c5108a39e51850e4948c91d1deb8c69c0b6dcf67797bacda4bcb1",
+      "proof_records": 18,
+      "public_sha256": "0x3dde5d881d62f826a48b5cee332354bfabfd33a8439e5394a4b793431b1a9f4a",
+      "same_elf": false,
+      "strict_issues": 0
+    }
+  },
+  "compiler": "b52e7e27804424cbd42f3ed31f51051c5a4ad73a",
+  "deployment": "0xbe4b792bc7ca5d9d5bba4ae5b88275d7eef8b9e4e26f6609e1d5cdc16416b5b8",
+  "network": {
+    "chain_id": "ckb_integration_test",
+    "genesis_hash": "0xb1308c5915db1ae2ed1511f83daf95224bbdef11e226d7054b5720b9efee90d5"
+  },
+  "public_compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+  "sdk": "1fbf3d4c9b35ef90bdb9e6621a8d26edde6325ce",
+  "signed_sha256": "0x9805bef4c87d9b0689f3111ce9f8d6a7685a5df0b5db13ba6b618578cfa03d43",
+  "source_sha256": "0xaf039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+  "steps": [
+    {
+      "architect": {
+        "admitted": false,
+        "reason": "ProtocolBundle must contain between 1 and 64 artifacts"
+      },
+      "bytes": 1115,
+      "developer": {
+        "admitted": false,
+        "reason": "ProtocolBundle must contain between 1 and 64 artifacts"
+      },
+      "native_groups": 0,
+      "node_status": "committed",
+      "operation": "creation",
+      "recipe": {
+        "actions": {
+          "transfer": {
+            "children": [],
+            "inputs": [
+              "in0"
+            ],
+            "outputs": [
+              "out0",
+              "out1",
+              "out2",
+              "out3",
+              "out4",
+              "out5"
+            ]
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0xaa2625ca95304be2c5e6eb14fe79577c2193d631b854f4400627f8996d7a14bd",
+      "trial": "rust",
+      "tx_hash": "0xc272cb2fce212a742979bc574e32526b55701f5d9401bd052f9a24b83ffe7be7",
+      "witness_bytes": 85
+    },
+    {
+      "architect": {
+        "admitted": false,
+        "reason": "ProtocolBundle must contain between 1 and 64 artifacts"
+      },
+      "bytes": 1081,
+      "developer": {
+        "admitted": false,
+        "reason": "ProtocolBundle must contain between 1 and 64 artifacts"
+      },
+      "native_groups": 0,
+      "node_status": "committed",
+      "operation": "spend",
+      "recipe": {
+        "actions": {
+          "transfer": {
+            "children": [],
+            "inputs": [
+              "in0",
+              "in1",
+              "in2",
+              "in3",
+              "in4",
+              "in5",
+              "in6"
+            ],
+            "outputs": [
+              "out0",
+              "out1"
+            ]
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0xf519669dc8eef037c36e06eddd4515024f0df1437a90a346e0a32563eb336bdf",
+      "trial": "rust",
+      "tx_hash": "0x713d3d0ccbd1e3fd1e00ed71906f683ddabf7df5a80bd2cfd49915fb6598102b",
+      "witness_bytes": 85
+    },
+    {
+      "architect": {
+        "admitted": true,
+        "assurance": "independent",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xa1cc9d741be3dfb0439e247c0a8b4a1d1a5ff901859a30c014cc9f58edb3252f"
+          }
+        ]
+      },
+      "bytes": 1115,
+      "controls": {
+        "assurance_mixing": true,
+        "stale_signature_commitment_and_dep_order_checked": true,
+        "wrong_recipe_port": true
+      },
+      "developer": {
+        "admitted": true,
+        "assurance": "compiled-source",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xa1cc9d741be3dfb0439e247c0a8b4a1d1a5ff901859a30c014cc9f58edb3252f"
+          }
+        ]
+      },
+      "native_groups": 1,
+      "node_status": "committed",
+      "operation": "creation",
+      "recipe": {
+        "actions": {
+          "discover-output": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "output",
+              "port": "out0",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340901",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "transfer": {
+            "children": [
+              "discover-output"
+            ],
+            "inputs": [
+              "in0"
+            ],
+            "outputs": [
+              "out0",
+              "out1",
+              "out2",
+              "out3",
+              "out4",
+              "out5"
+            ]
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0x48708dacee413e5a39e517fd572f4e7bba8b7ee2070b2f3b8e8ddd3bb93360be",
+      "trial": "cellscript",
+      "tx_hash": "0x2821a042a7c2ed37247e06f95d179bc2ee82e8e784806012b5f5a8198252b05d",
+      "witness_bytes": 85
+    },
+    {
+      "architect": {
+        "admitted": true,
+        "assurance": "independent",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-input",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "input_type_proxy-input",
+            "code_cell_dep_index": 2,
+            "direct_script_group": true,
+            "entry": "input_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 2,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x8d7262fa47fe5c8a5fe0384ba0b993dec0ad689d3ce02ae9b80e6b708a24c75e",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "lock_proxy-input",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "lock_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xcdc2ead3eb2cfb5403d12f7c13097d735d677c0dde5f6dd9d24ef73bfff8eb8f",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "output_type_proxy-input",
+            "code_cell_dep_index": 3,
+            "direct_script_group": true,
+            "entry": "output_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 3,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x9d6aa367ab88e01db11b56d916e0146380be410bd451b350b36fbddfd798d71b",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "single_use-input",
+            "code_cell_dep_index": 5,
+            "direct_script_group": true,
+            "entry": "single_use",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 5,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x1038218a92be5058b044989a2b8ab5de0f3273383dfb20213594983557326be5",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "time_lock-input",
+            "code_cell_dep_index": 6,
+            "direct_script_group": true,
+            "entry": "time_lock",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 6,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x96a41a9d614b90bf145fb09e4eee140ab56ecf92178f355093b01af1509df6a8",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "type_burn-input",
+            "code_cell_dep_index": 4,
+            "direct_script_group": true,
+            "entry": "type_burn",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 4,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x7b401653a1f3cc3cbc8867fcfec27047fd0bc5f2e27e2824af701e8697863ac4",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          }
+        ]
+      },
+      "bytes": 1081,
+      "controls": {
+        "assurance_mixing": true,
+        "stale_signature_commitment_and_dep_order_checked": false,
+        "wrong_recipe_port": true
+      },
+      "developer": {
+        "admitted": true,
+        "assurance": "compiled-source",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-input",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+            "script_role": "type",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "input_type_proxy-input",
+            "code_cell_dep_index": 2,
+            "direct_script_group": true,
+            "entry": "input_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 2,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x8d7262fa47fe5c8a5fe0384ba0b993dec0ad689d3ce02ae9b80e6b708a24c75e",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "lock_proxy-input",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "lock_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xcdc2ead3eb2cfb5403d12f7c13097d735d677c0dde5f6dd9d24ef73bfff8eb8f",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "output_type_proxy-input",
+            "code_cell_dep_index": 3,
+            "direct_script_group": true,
+            "entry": "output_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 3,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x9d6aa367ab88e01db11b56d916e0146380be410bd451b350b36fbddfd798d71b",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "single_use-input",
+            "code_cell_dep_index": 5,
+            "direct_script_group": true,
+            "entry": "single_use",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 5,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x1038218a92be5058b044989a2b8ab5de0f3273383dfb20213594983557326be5",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "time_lock-input",
+            "code_cell_dep_index": 6,
+            "direct_script_group": true,
+            "entry": "time_lock",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 6,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x96a41a9d614b90bf145fb09e4eee140ab56ecf92178f355093b01af1509df6a8",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          },
+          {
+            "artifact": "type_burn-input",
+            "code_cell_dep_index": 4,
+            "direct_script_group": true,
+            "entry": "type_burn",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 4,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x7b401653a1f3cc3cbc8867fcfec27047fd0bc5f2e27e2824af701e8697863ac4",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0xd46f277e0cdabdbed6bc2ec1cffd9998078fe97278ef8b3a3a87a8076ef581a8"
+          }
+        ]
+      },
+      "native_groups": 8,
+      "node_status": "committed",
+      "operation": "spend",
+      "recipe": {
+        "actions": {
+          "discover-input": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "input",
+              "port": "in1",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340901",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "discover-output": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "output",
+              "port": "out0",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340902",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "input_type_proxy-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "input_type_proxy"
+              },
+              "location": "input",
+              "port": "in2",
+              "script": {
+                "args": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+                "code_hash": "0x6e0f96e57082e20ab3db19148ed052c92670016a93b573dd258b185e6379830a",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "lock_proxy-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "lock_proxy"
+              },
+              "location": "input",
+              "port": "in1",
+              "script": {
+                "args": "0xd389a98cbad3de16dac1e93c027847c45fd160260b0f3ad1d47214201a82934b",
+                "code_hash": "0x0f7f0fde4f7e05be5f4d4de3331dc303199184282cce74902983f2a4704ba93e",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "output_type_proxy-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "output_type_proxy"
+              },
+              "location": "input",
+              "port": "in3",
+              "script": {
+                "args": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+                "code_hash": "0xf71f293aa71f1f27cb07beba5312762fcba94652bddf06add00d45560098791d",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "single_use-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "single_use"
+              },
+              "location": "input",
+              "port": "in5",
+              "script": {
+                "args": "0xbe4b792bc7ca5d9d5bba4ae5b88275d7eef8b9e4e26f6609e1d5cdc16416b5b811000000",
+                "code_hash": "0xdd0828d3a47f8cf11e5f7a0e41c533a4dd61312bac6915a617343e69cf4b9eeb",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "time_lock-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "time_lock"
+              },
+              "location": "input",
+              "port": "in6",
+              "script": {
+                "args": "0xd389a98cbad3de16dac1e93c027847c45fd160260b0f3ad1d47214201a82934b0400000000000000",
+                "code_hash": "0x8e345a0778ad629b172fefdd2af75d8d1c531c04c1a33e83987082877ff7bc11",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "transfer": {
+            "children": [
+              "lock_proxy-input",
+              "discover-input",
+              "input_type_proxy-input",
+              "output_type_proxy-input",
+              "type_burn-input",
+              "single_use-input",
+              "time_lock-input",
+              "discover-output"
+            ],
+            "inputs": [
+              "in0",
+              "in1",
+              "in2",
+              "in3",
+              "in4",
+              "in5",
+              "in6"
+            ],
+            "outputs": [
+              "out0",
+              "out1"
+            ]
+          },
+          "type_burn-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "type_burn"
+              },
+              "location": "input",
+              "port": "in4",
+              "script": {
+                "args": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+                "code_hash": "0x437109860b0818f672459d5e56bda1bd7f42eef83c85556164f1a5d77d314c90",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0x539054f7c9a411cbee28f0e515aaec5410acf0e9de7758c98d5b8cc600606860",
+      "trial": "cellscript",
+      "tx_hash": "0x6c6859dfd448f6e043479f62550718f93fb58b860d91fcbf9bd91237b7d44406",
+      "witness_bytes": 85
+    },
+    {
+      "architect": {
+        "admitted": true,
+        "assurance": "independent",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x891fc90f13ca9a9aa8e5a831ee9a2605c09238de2f1203245f142b634f916aa7"
+          }
+        ]
+      },
+      "bytes": 1115,
+      "controls": {
+        "assurance_mixing": true,
+        "stale_signature_commitment_and_dep_order_checked": true,
+        "wrong_recipe_port": true
+      },
+      "developer": {
+        "admitted": true,
+        "assurance": "compiled-source",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x891fc90f13ca9a9aa8e5a831ee9a2605c09238de2f1203245f142b634f916aa7"
+          }
+        ]
+      },
+      "native_groups": 1,
+      "node_status": "committed",
+      "operation": "creation",
+      "recipe": {
+        "actions": {
+          "discover-output": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "output",
+              "port": "out0",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340901",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "transfer": {
+            "children": [
+              "discover-output"
+            ],
+            "inputs": [
+              "in0"
+            ],
+            "outputs": [
+              "out0",
+              "out1",
+              "out2",
+              "out3",
+              "out4",
+              "out5"
+            ]
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0x6dbcd34405cbc7575f88889f1e86a83cba024182aa5d1286127e032068ff75a7",
+      "trial": "mixed",
+      "tx_hash": "0x77a20479aecfd74f742e59d12596a22b86da64ae46f5577bf6d420a8e30e8b08",
+      "witness_bytes": 85
+    },
+    {
+      "architect": {
+        "admitted": true,
+        "assurance": "independent",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-input",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "lock_proxy-input",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "lock_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xcdc2ead3eb2cfb5403d12f7c13097d735d677c0dde5f6dd9d24ef73bfff8eb8f",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "output_type_proxy-input",
+            "code_cell_dep_index": 3,
+            "direct_script_group": true,
+            "entry": "output_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 3,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x9d6aa367ab88e01db11b56d916e0146380be410bd451b350b36fbddfd798d71b",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "single_use-input",
+            "code_cell_dep_index": 5,
+            "direct_script_group": true,
+            "entry": "single_use",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 5,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x5806f8ab95b68c5f472819cb9327c11bcc55784324e827cc76db630162c1b5f6",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          }
+        ]
+      },
+      "bytes": 1081,
+      "controls": {
+        "assurance_mixing": true,
+        "stale_signature_commitment_and_dep_order_checked": false,
+        "wrong_recipe_port": true
+      },
+      "developer": {
+        "admitted": true,
+        "assurance": "compiled-source",
+        "fee_shannons": 100000000,
+        "groups": [
+          {
+            "artifact": "discover-input",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xf1b5de8ad727a5e5291fd723b4b915de889f38db75d278f0ac51af282c6355f1",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "discover-output",
+            "code_cell_dep_index": 7,
+            "direct_script_group": true,
+            "entry": "discover",
+            "entry_kind": "action",
+            "execution": "not-executed",
+            "input_indexes": [],
+            "output_indexes": [
+              {
+                "global_index": 0,
+                "group_index": 0
+              }
+            ],
+            "script_hash": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+            "script_role": "type",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "lock_proxy-input",
+            "code_cell_dep_index": 1,
+            "direct_script_group": true,
+            "entry": "lock_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 1,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0xcdc2ead3eb2cfb5403d12f7c13097d735d677c0dde5f6dd9d24ef73bfff8eb8f",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "output_type_proxy-input",
+            "code_cell_dep_index": 3,
+            "direct_script_group": true,
+            "entry": "output_type_proxy",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 3,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x9d6aa367ab88e01db11b56d916e0146380be410bd451b350b36fbddfd798d71b",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          },
+          {
+            "artifact": "single_use-input",
+            "code_cell_dep_index": 5,
+            "direct_script_group": true,
+            "entry": "single_use",
+            "entry_kind": "lock",
+            "execution": "not-executed",
+            "input_indexes": [
+              {
+                "global_index": 5,
+                "group_index": 0
+              }
+            ],
+            "output_indexes": [],
+            "script_hash": "0x5806f8ab95b68c5f472819cb9327c11bcc55784324e827cc76db630162c1b5f6",
+            "script_role": "lock",
+            "transaction_bytes_hash": "0x3d455c7ad173af2cf7e03452330f77d9400feb6d9654df4a5222dc929d040c54"
+          }
+        ]
+      },
+      "native_groups": 5,
+      "node_status": "committed",
+      "operation": "spend",
+      "recipe": {
+        "actions": {
+          "discover-input": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "input",
+              "port": "in1",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340901",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "discover-output": {
+            "entry": {
+              "entry": {
+                "kind": "action",
+                "name": "discover"
+              },
+              "location": "output",
+              "port": "out0",
+              "script": {
+                "args": "0x864da896cff2b1da3e4b2f53da0d7d436c00377e5f292d4863e8bf7d5746340902",
+                "code_hash": "0x376f02e3b3fff95001be436032b749dc479db66817052fbfff348a4efb7316f9",
+                "hash_type": "data2"
+              },
+              "script_role": "type",
+              "slot_action": "transfer"
+            }
+          },
+          "lock_proxy-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "lock_proxy"
+              },
+              "location": "input",
+              "port": "in1",
+              "script": {
+                "args": "0xd389a98cbad3de16dac1e93c027847c45fd160260b0f3ad1d47214201a82934b",
+                "code_hash": "0x0f7f0fde4f7e05be5f4d4de3331dc303199184282cce74902983f2a4704ba93e",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "output_type_proxy-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "output_type_proxy"
+              },
+              "location": "input",
+              "port": "in3",
+              "script": {
+                "args": "0x3c6a46d0748a9caaf655d350129703abbefc646f8f2e972ef2e96ea46cf0b0da",
+                "code_hash": "0xf71f293aa71f1f27cb07beba5312762fcba94652bddf06add00d45560098791d",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "single_use-input": {
+            "entry": {
+              "entry": {
+                "kind": "lock",
+                "name": "single_use"
+              },
+              "location": "input",
+              "port": "in5",
+              "script": {
+                "args": "0xbe4b792bc7ca5d9d5bba4ae5b88275d7eef8b9e4e26f6609e1d5cdc16416b5b813000000",
+                "code_hash": "0xdd0828d3a47f8cf11e5f7a0e41c533a4dd61312bac6915a617343e69cf4b9eeb",
+                "hash_type": "data2"
+              },
+              "script_role": "lock",
+              "slot_action": "transfer"
+            }
+          },
+          "transfer": {
+            "children": [
+              "lock_proxy-input",
+              "discover-input",
+              "output_type_proxy-input",
+              "single_use-input",
+              "discover-output"
+            ],
+            "inputs": [
+              "in0",
+              "in1",
+              "in2",
+              "in3",
+              "in4",
+              "in5",
+              "in6"
+            ],
+            "outputs": [
+              "out0",
+              "out1"
+            ]
+          }
+        },
+        "roots": [
+          "transfer"
+        ]
+      },
+      "signed_sha256": "0x3cfb7a846375d47b8f033351637ae2777f84c1feff23caefc2f49f9df1e89314",
+      "trial": "mixed",
+      "tx_hash": "0x3f6e86bfd3e9846b0b5e9f5b8f6b9e00d418b0a1625440f15c082120a24f1144",
+      "witness_bytes": 85
+    }
+  ]
+}

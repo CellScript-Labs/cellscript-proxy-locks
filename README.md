@@ -1,5 +1,7 @@
 # CKB Proxy Locks in CellScript
 
+**[0.40 deployment replay](research/current/)** · Each assurance mode rebuilt 4 signed transactions exactly. The 7 ELF files shrank in total by 432 bytes.
+
 An independent [Grand Translation](NOTICE.md) implementation of
 [ckb-devrel/ckb-proxy-locks at 38b7e1d](https://github.com/ckb-devrel/ckb-proxy-locks/tree/38b7e1df19828f2203c01b30340be26691b70d7a)
 by Hanssen0, xcshuan, ashuralyk, Hanssen and fgh. Upstream has no
