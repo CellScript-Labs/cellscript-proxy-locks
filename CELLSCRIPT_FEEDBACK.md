@@ -79,3 +79,11 @@ the same source closure as the signed artifact. A lock for the earlier
 source failed with E2610. Regenerating the dependency-free locks once
 and verifying the resulting ELF and metadata in both modes allows
 reproduction without changing the earlier evidence.
+
+## Boolean joins and deployment identity at 96c563732
+
+A shared return slot reduced the time Lock by 64 bytes while preserving
+the proof and effect digests. The [fresh run](research/tail-return/)
+checks the new identity on an integration node, then reproduces both
+native and mixed transactions in Developer and Architect mode. Reusing
+the earlier receipt would bind a different program.
