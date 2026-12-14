@@ -4,8 +4,10 @@
 
 All 8 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
 
-All findings below concern [1f465296](compiler.rev). Reproduce with
-`./scripts/check.sh`. The pinned compiler remains unmodified.
+The [default compiler](compiler.rev) is `e98a6b3c`. Run `./scripts/check.sh`.
+The input and output scans now share `matches_owner_type(cell: SourceView)`.
+The helper tests presence before the full Type hash read. All 101 fixture
+identities and exit pairs match the `1f465296` run.
 
 ## PX-01 · Medium · Runtime rejection identity
 
@@ -20,11 +22,11 @@ for clients that require historical error numbers.
 
 ## PX-02 · Medium · Stack cost of shared prefix checks
 
-The [time-lock](src/proxy.cell) `matched` fixture uses 5,536 stack bytes
+The [time-lock](src/proxy.cell) `matched` fixture uses 2,112 stack bytes
 against 992 in Rust. The largest total touched-page footprint falls
 substantially even though stack depth rises. [Disabling inlining](docs/controls.json)
-saves 336 stack bytes for this entry and adds 104 ELF bytes. A repeated
-exact-size fast path adds 688 bytes per Lock. A generic, bounded
+saves 416 stack bytes for this entry and adds 216 ELF bytes. A repeated
+exact-size fast path adds 712 to 800 bytes per Lock. A generic, bounded
 non-terminating Script argument prefix comparison and stack-aware
 inlining would help. For the owner scan, a mismatching candidate must
 allow the next input to be tested. An asserting prefix helper would stop
@@ -32,21 +34,16 @@ the scan too soon.
 
 ## PX-03 · Medium · W3012 on untyped group views
 
-In time-lock replace `ckb::input_since_at(source::group_input(i))`
-with the mechanical recommendation
-`ckb::since_to_raw((source::group_input(i)).since)`. The latter reports
-`type 'U64' does not support field access`. The migration should retain
-the untyped position and source kind. This protocol accepts arbitrary
-Cell data, so a typed data schema cannot be inferred. Consider an
-explicit indexed raw reader or a quick-fix that distinguishes untyped
-and typed input views. The working entry retains the indexed reader.
+The old diagnostic recommended reading `.since` from an untyped
+position. That expression fails type checking. The current source keeps
+`ckb::input_since_at(source::group_input(i))` for the schema-free input.
 The partial ordering of the upstream Rust Since comparison is a
 separate protocol decision, documented in [verification](docs/VERIFICATION.md).
 
 ## PX-04 · Low · External-only transaction boundary
 
-At [c4a998a8](research/admission/compiler.rev) run
-`./research/admission/replay.sh /path/to/CellScript /path/to/ckb-sdk-rust`.
+At [e98a6b3c](research/admission/compiler.rev) run
+`./research/admission/replay.sh`.
 Both modes reconstruct native and mixed transactions, including a
 seven-input spend with one witness. For the two fully external controls
 they require at least one CellScript artifact, although those exact

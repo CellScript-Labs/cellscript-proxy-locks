@@ -1,1027 +1,1027 @@
 {
   "exact-32-specialization": {
     "input-type-proxy-lock": {
-      "elf_bytes": 3952,
-      "elf_sha256": "1f4255b9272fde22bd6d8b9006ede664c1387f18e327e8b192691c0fd3421dd1",
+      "elf_bytes": 3888,
+      "elf_sha256": "ebd4e4d920e7573b1e5363e7ad57311c0b5086d53083a858caffb23148a34b18",
       "rows": [
         {
           "case": "matched",
-          "cycles": 9129,
-          "stack": 5408
+          "cycles": 9097,
+          "stack": 2000
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 9129,
-          "stack": 5408
+          "cycles": 9097,
+          "stack": 2000
         },
         {
           "case": "args-0",
-          "cycles": 2056,
-          "stack": 2528
+          "cycles": 2030,
+          "stack": 1872
         },
         {
           "case": "args-31",
-          "cycles": 2056,
-          "stack": 2528
+          "cycles": 2030,
+          "stack": 1872
         },
         {
           "case": "args-33",
-          "cycles": 11596,
-          "stack": 5280
+          "cycles": 11563,
+          "stack": 1904
         },
         {
           "case": "args-4097",
-          "cycles": 11652,
-          "stack": 5280
+          "cycles": 11619,
+          "stack": 1904
         },
         {
           "case": "corrupt-0",
-          "cycles": 8625,
-          "stack": 5408
+          "cycles": 8595,
+          "stack": 2000
         },
         {
           "case": "corrupt-15",
-          "cycles": 8865,
-          "stack": 5408
+          "cycles": 8835,
+          "stack": 2000
         },
         {
           "case": "corrupt-31",
-          "cycles": 9121,
-          "stack": 5408
+          "cycles": 9091,
+          "stack": 2000
         },
         {
           "case": "absent",
-          "cycles": 4938,
-          "stack": 3872
+          "cycles": 4916,
+          "stack": 1904
         },
         {
           "case": "both-sides",
-          "cycles": 9129,
-          "stack": 5408
+          "cycles": 9097,
+          "stack": 2000
         },
         {
           "case": "wrong-side",
-          "cycles": 4938,
-          "stack": 3872
+          "cycles": 4916,
+          "stack": 1904
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     },
     "lock-proxy-lock": {
-      "elf_bytes": 3680,
-      "elf_sha256": "ca5d186d7ca5e0595285670ffa4be847134183375386714d6b0106443f57229d",
+      "elf_bytes": 3584,
+      "elf_sha256": "7f9cb0424f02a0f23d5485e99f2e05ad1f9695a5e39129aedd54f38e2e8837da",
       "rows": [
         {
           "case": "matched",
-          "cycles": 11581,
-          "stack": 5392
+          "cycles": 11511,
+          "stack": 1968
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 11581,
-          "stack": 5392
+          "cycles": 11511,
+          "stack": 1968
         },
         {
           "case": "args-0",
-          "cycles": 1988,
-          "stack": 2528
+          "cycles": 1954,
+          "stack": 1840
         },
         {
           "case": "args-31",
-          "cycles": 1988,
-          "stack": 2528
+          "cycles": 1954,
+          "stack": 1840
         },
         {
           "case": "args-33",
-          "cycles": 12759,
-          "stack": 5264
+          "cycles": 12687,
+          "stack": 1872
         },
         {
           "case": "args-4097",
-          "cycles": 12815,
-          "stack": 5264
+          "cycles": 12743,
+          "stack": 1872
         },
         {
           "case": "corrupt-0",
-          "cycles": 11074,
-          "stack": 5392
+          "cycles": 11012,
+          "stack": 1968
         },
         {
           "case": "corrupt-15",
-          "cycles": 11314,
-          "stack": 5392
+          "cycles": 11252,
+          "stack": 1968
         },
         {
           "case": "corrupt-31",
-          "cycles": 11570,
-          "stack": 5392
+          "cycles": 11508,
+          "stack": 1968
         },
         {
           "case": "owner-absent",
-          "cycles": 11074,
-          "stack": 5392
+          "cycles": 11012,
+          "stack": 1968
         },
         {
           "case": "two-group-inputs",
-          "cycles": 15818,
-          "stack": 5392
+          "cycles": 15740,
+          "stack": 1968
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     },
     "output-type-proxy-lock": {
-      "elf_bytes": 3952,
-      "elf_sha256": "1a8d64c0760814c9489d646e59dbc47ee8464b539fa8eac140dee0bfbd9ac359",
+      "elf_bytes": 3888,
+      "elf_sha256": "2ccdc301ff7de41cfe89016f10b06eddb1db40f0b5b3f6452b211819d3528e32",
       "rows": [
         {
           "case": "matched",
-          "cycles": 8002,
-          "stack": 5408
+          "cycles": 7962,
+          "stack": 2000
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 8002,
-          "stack": 5408
+          "cycles": 7962,
+          "stack": 2000
         },
         {
           "case": "args-0",
-          "cycles": 2056,
-          "stack": 2528
+          "cycles": 2030,
+          "stack": 1872
         },
         {
           "case": "args-31",
-          "cycles": 2056,
-          "stack": 2528
+          "cycles": 2030,
+          "stack": 1872
         },
         {
           "case": "args-33",
-          "cycles": 10469,
-          "stack": 5280
+          "cycles": 10428,
+          "stack": 1904
         },
         {
           "case": "args-4097",
-          "cycles": 10525,
-          "stack": 5280
+          "cycles": 10484,
+          "stack": 1904
         },
         {
           "case": "corrupt-0",
-          "cycles": 7498,
-          "stack": 5408
+          "cycles": 7460,
+          "stack": 2000
         },
         {
           "case": "corrupt-15",
-          "cycles": 7738,
-          "stack": 5408
+          "cycles": 7700,
+          "stack": 2000
         },
         {
           "case": "corrupt-31",
-          "cycles": 7994,
-          "stack": 5408
+          "cycles": 7956,
+          "stack": 2000
         },
         {
           "case": "absent",
-          "cycles": 3811,
-          "stack": 3872
+          "cycles": 3781,
+          "stack": 1904
         },
         {
           "case": "both-sides",
-          "cycles": 8002,
-          "stack": 5408
+          "cycles": 7962,
+          "stack": 2000
         },
         {
           "case": "wrong-side",
-          "cycles": 3811,
-          "stack": 3872
+          "cycles": 3781,
+          "stack": 1904
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     },
     "single-use-lock": {
-      "elf_bytes": 4200,
-      "elf_sha256": "fef04a784cdbf25a0a6de0b9d06b443d7a476fdc9dac038ee731eebb5b327533",
+      "elf_bytes": 4072,
+      "elf_sha256": "a250937ed659a30dd5e7783fd1c9d02f3a5704711df756dbbbd682c94a5f7e43",
       "rows": [
         {
           "case": "matched",
-          "cycles": 14934,
-          "stack": 4096
+          "cycles": 14851,
+          "stack": 2000
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 14934,
-          "stack": 4096
+          "cycles": 14851,
+          "stack": 2000
         },
         {
           "case": "args-0",
-          "cycles": 2118,
-          "stack": 2656
+          "cycles": 2076,
+          "stack": 1952
         },
         {
           "case": "args-35",
-          "cycles": 2118,
-          "stack": 2656
+          "cycles": 2076,
+          "stack": 1952
         },
         {
           "case": "args-37",
-          "cycles": 14936,
-          "stack": 4096
+          "cycles": 14853,
+          "stack": 2000
         },
         {
           "case": "args-4097",
-          "cycles": 15246,
-          "stack": 4096
+          "cycles": 15163,
+          "stack": 2000
         },
         {
           "case": "corrupt-0",
-          "cycles": 11291,
-          "stack": 4096
+          "cycles": 11216,
+          "stack": 2000
         },
         {
           "case": "corrupt-15",
-          "cycles": 13046,
-          "stack": 4096
+          "cycles": 12971,
+          "stack": 2000
         },
         {
           "case": "corrupt-31",
-          "cycles": 14918,
-          "stack": 4096
+          "cycles": 14843,
+          "stack": 2000
         },
         {
           "case": "index-low",
-          "cycles": 8211,
-          "stack": 3904
+          "cycles": 8145,
+          "stack": 1984
         },
         {
           "case": "index-high",
-          "cycles": 8211,
-          "stack": 3904
+          "cycles": 8145,
+          "stack": 1984
         },
         {
           "case": "other-since",
-          "cycles": 14934,
-          "stack": 4096
+          "cycles": 14851,
+          "stack": 2000
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     },
     "time-lock": {
-      "elf_bytes": 5184,
-      "elf_sha256": "765ce35b91dc6773fe88e56d1918838bccb6ea433f366007f796907e4dcb05af",
+      "elf_bytes": 5112,
+      "elf_sha256": "1280805a792d5d5eb88b7859b7d5d2d5f9fc8c8d84e6d81b08dcdf9a7fc4e719",
       "rows": [
         {
           "case": "matched",
-          "cycles": 16462,
-          "stack": 5680
+          "cycles": 16390,
+          "stack": 2368
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 16462,
-          "stack": 5680
+          "cycles": 16390,
+          "stack": 2368
         },
         {
           "case": "args-0",
-          "cycles": 2364,
-          "stack": 2944
+          "cycles": 2346,
+          "stack": 2336
         },
         {
           "case": "args-39",
-          "cycles": 2364,
-          "stack": 2944
+          "cycles": 2346,
+          "stack": 2336
         },
         {
           "case": "args-41",
-          "cycles": 16463,
-          "stack": 5680
+          "cycles": 16391,
+          "stack": 2368
         },
         {
           "case": "args-4097",
-          "cycles": 16517,
-          "stack": 5680
+          "cycles": 16445,
+          "stack": 2368
         },
         {
           "case": "corrupt-0",
-          "cycles": 9491,
-          "stack": 5680
+          "cycles": 9442,
+          "stack": 2368
         },
         {
           "case": "corrupt-15",
-          "cycles": 11246,
-          "stack": 5680
+          "cycles": 11197,
+          "stack": 2368
         },
         {
           "case": "corrupt-31",
-          "cycles": 13118,
-          "stack": 5680
+          "cycles": 13069,
+          "stack": 2368
         },
         {
           "case": "owner-absent",
-          "cycles": 9491,
-          "stack": 5680
+          "cycles": 9442,
+          "stack": 2368
         },
         {
           "case": "owner-before-time",
-          "cycles": 9491,
-          "stack": 5680
+          "cycles": 9442,
+          "stack": 2368
         },
         {
           "case": "early",
-          "cycles": 16426,
-          "stack": 5680
+          "cycles": 16354,
+          "stack": 2368
         },
         {
           "case": "above",
-          "cycles": 16462,
-          "stack": 5680
+          "cycles": 16390,
+          "stack": 2368
         },
         {
           "case": "second-early",
-          "cycles": 20979,
-          "stack": 5680
+          "cycles": 20898,
+          "stack": 2368
         },
         {
           "case": "first-early",
-          "cycles": 19913,
-          "stack": 5680
+          "cycles": 19832,
+          "stack": 2368
         },
         {
           "case": "two-mature",
-          "cycles": 21015,
-          "stack": 5680
+          "cycles": 20934,
+          "stack": 2368
         },
         {
           "case": "relative-before",
-          "cycles": 16426,
-          "stack": 5680
+          "cycles": 16354,
+          "stack": 2368
         },
         {
           "case": "relative-equal",
-          "cycles": 16462,
-          "stack": 5680
+          "cycles": 16390,
+          "stack": 2368
         },
         {
           "case": "timestamp-before",
-          "cycles": 16454,
-          "stack": 5680
+          "cycles": 16382,
+          "stack": 2368
         },
         {
           "case": "timestamp-above",
-          "cycles": 16490,
-          "stack": 5680
+          "cycles": 16418,
+          "stack": 2368
         },
         {
           "case": "relative-absolute",
-          "cycles": 16188,
-          "stack": 5680
+          "cycles": 16116,
+          "stack": 2368
         },
         {
           "case": "different-metrics",
-          "cycles": 16382,
-          "stack": 5680
+          "cycles": 16310,
+          "stack": 2368
         },
         {
           "case": "epoch-number",
-          "cycles": 16720,
-          "stack": 5680
+          "cycles": 16527,
+          "stack": 2368
         },
         {
           "case": "epoch-before",
-          "cycles": 16800,
-          "stack": 5680
+          "cycles": 16724,
+          "stack": 2368
         },
         {
           "case": "epoch-above",
-          "cycles": 16836,
-          "stack": 5680
+          "cycles": 16760,
+          "stack": 2368
         },
         {
           "case": "epoch-equal",
-          "cycles": 16836,
-          "stack": 5680
+          "cycles": 16760,
+          "stack": 2368
         },
         {
           "case": "epoch-zero-length",
-          "cycles": 16845,
-          "stack": 5680
+          "cycles": 16769,
+          "stack": 2368
         },
         {
           "case": "epoch-fraction-max",
-          "cycles": 16800,
-          "stack": 5680
+          "cycles": 16724,
+          "stack": 2368
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     },
     "type-burn-lock": {
-      "elf_bytes": 4296,
-      "elf_sha256": "b51087c58440c8d895f1266afb58c03d8c7c1c6564cd3c1d4bd15af4499f1a7b",
+      "elf_bytes": 4176,
+      "elf_sha256": "d6f7c3eb9e2dcf51b3416a1c3291a0bdc55cf8f236d27bf32646f65184e15f48",
       "rows": [
         {
           "case": "matched",
-          "cycles": 10992,
-          "stack": 5424
+          "cycles": 11021,
+          "stack": 2096
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 10992,
-          "stack": 5424
+          "cycles": 11021,
+          "stack": 2096
         },
         {
           "case": "args-0",
-          "cycles": 2142,
-          "stack": 2544
+          "cycles": 2102,
+          "stack": 1504
         },
         {
           "case": "args-31",
-          "cycles": 2142,
-          "stack": 2544
+          "cycles": 2102,
+          "stack": 1504
         },
         {
           "case": "args-33",
-          "cycles": 13459,
-          "stack": 5296
+          "cycles": 13487,
+          "stack": 2000
         },
         {
           "case": "args-4097",
-          "cycles": 13515,
-          "stack": 5296
+          "cycles": 13543,
+          "stack": 2000
         },
         {
           "case": "corrupt-0",
-          "cycles": 8723,
-          "stack": 5424
+          "cycles": 8732,
+          "stack": 2096
         },
         {
           "case": "corrupt-15",
-          "cycles": 8963,
-          "stack": 5424
+          "cycles": 8972,
+          "stack": 2096
         },
         {
           "case": "corrupt-31",
-          "cycles": 9219,
-          "stack": 5424
+          "cycles": 9228,
+          "stack": 2096
         },
         {
           "case": "absent",
-          "cycles": 5036,
-          "stack": 3888
+          "cycles": 5053,
+          "stack": 2000
         },
         {
           "case": "both-sides",
-          "cycles": 15142,
-          "stack": 5424
+          "cycles": 15177,
+          "stack": 2096
         },
         {
           "case": "wrong-side",
-          "cycles": 5036,
-          "stack": 3888
+          "cycles": 5053,
+          "stack": 2000
         }
       ],
-      "source_sha256": "e5e0e4dbbbee9666e2d615d3ed6cfd5d332b84c1e5366e2f8a2b899343d609c1"
+      "source_sha256": "f5fbebe2da429a20fd1e4707e5b48c60837c0f661042ee715b127c21e8ffa7a9"
     }
   },
   "without-inlining": {
     "easy-to-discover-type": {
-      "elf_bytes": 3784,
-      "elf_sha256": "4a1590ca2ea9e27208bdaf254c9985fc5aef550aabdc04a8599b72c01c68974d",
+      "elf_bytes": 3712,
+      "elf_sha256": "8dfa5377cf9c95bd2b7cc6692afc9501c3aea6260fd0f1c84a531d6eb8c3174e",
       "rows": [
         {
           "case": "matched",
-          "cycles": 9137,
-          "stack": 3056
+          "cycles": 9101,
+          "stack": 2016
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 9137,
-          "stack": 3056
+          "cycles": 9101,
+          "stack": 2016
         },
         {
           "case": "args-0",
-          "cycles": 3727,
-          "stack": 2960
+          "cycles": 3691,
+          "stack": 1920
         },
         {
           "case": "args-31",
-          "cycles": 3727,
-          "stack": 2960
+          "cycles": 3691,
+          "stack": 1920
         },
         {
           "case": "args-33",
-          "cycles": 11609,
-          "stack": 2960
+          "cycles": 11573,
+          "stack": 1920
         },
         {
           "case": "args-4097",
-          "cycles": 11665,
-          "stack": 2960
+          "cycles": 11629,
+          "stack": 1920
         },
         {
           "case": "corrupt-0",
-          "cycles": 6795,
-          "stack": 3056
+          "cycles": 6759,
+          "stack": 2016
         },
         {
           "case": "corrupt-15",
-          "cycles": 7035,
-          "stack": 3056
+          "cycles": 6999,
+          "stack": 2016
         },
         {
           "case": "corrupt-31",
-          "cycles": 7291,
-          "stack": 3056
+          "cycles": 7255,
+          "stack": 2016
         },
         {
           "case": "mismatched-second-output",
-          "cycles": 8621,
-          "stack": 3056
+          "cycles": 8585,
+          "stack": 2016
         },
         {
           "case": "destroy",
-          "cycles": 2640,
-          "stack": 2960
+          "cycles": 2604,
+          "stack": 1920
         },
         {
           "case": "destroy-bad-prefix",
-          "cycles": 2643,
-          "stack": 2960
+          "cycles": 2607,
+          "stack": 1920
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "input-type-proxy-lock": {
-      "elf_bytes": 3264,
-      "elf_sha256": "ec2bff7db4b37faf1d7d008c996e89364ab0c03078cae212c28e52d8b0edc5e5",
+      "elf_bytes": 3280,
+      "elf_sha256": "e2c5b8924bcfa318d1cc845f29f3d35ec8608a9cd905d7b2e7f4ffe6cd4a889d",
       "rows": [
         {
           "case": "matched",
-          "cycles": 10845,
-          "stack": 5136
+          "cycles": 10907,
+          "stack": 1664
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 10845,
-          "stack": 5136
+          "cycles": 10907,
+          "stack": 1664
         },
         {
           "case": "args-0",
-          "cycles": 1884,
-          "stack": 2528
+          "cycles": 1878,
+          "stack": 1360
         },
         {
           "case": "args-31",
-          "cycles": 1884,
-          "stack": 2528
+          "cycles": 1878,
+          "stack": 1360
         },
         {
           "case": "args-33",
-          "cycles": 10846,
-          "stack": 5136
+          "cycles": 10908,
+          "stack": 1664
         },
         {
           "case": "args-4097",
-          "cycles": 10902,
-          "stack": 5136
+          "cycles": 10964,
+          "stack": 1664
         },
         {
           "case": "corrupt-0",
-          "cycles": 7202,
-          "stack": 5136
+          "cycles": 7266,
+          "stack": 1664
         },
         {
           "case": "corrupt-15",
-          "cycles": 8957,
-          "stack": 5136
+          "cycles": 9021,
+          "stack": 1664
         },
         {
           "case": "corrupt-31",
-          "cycles": 10829,
-          "stack": 5136
+          "cycles": 10893,
+          "stack": 1664
         },
         {
           "case": "absent",
-          "cycles": 4766,
-          "stack": 3872
+          "cycles": 4830,
+          "stack": 1568
         },
         {
           "case": "both-sides",
-          "cycles": 10845,
-          "stack": 5136
+          "cycles": 10907,
+          "stack": 1664
         },
         {
           "case": "wrong-side",
-          "cycles": 4766,
-          "stack": 3872
+          "cycles": 4830,
+          "stack": 1568
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "lock-proxy-lock": {
-      "elf_bytes": 2992,
-      "elf_sha256": "bc76689bbbdd8cff7ab1ce2609d1033e72ce7035a8035b6d24a782f1ae788640",
+      "elf_bytes": 2920,
+      "elf_sha256": "17c65dc1b60e82b2bf4ab923ddb59ef79d84b0f5374a518997b02c3b9eab6128",
       "rows": [
         {
           "case": "matched",
-          "cycles": 11430,
-          "stack": 5120
+          "cycles": 11394,
+          "stack": 1616
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 11430,
-          "stack": 5120
+          "cycles": 11394,
+          "stack": 1616
         },
         {
           "case": "args-0",
-          "cycles": 1816,
-          "stack": 2528
+          "cycles": 1788,
+          "stack": 1360
         },
         {
           "case": "args-31",
-          "cycles": 1816,
-          "stack": 2528
+          "cycles": 1788,
+          "stack": 1360
         },
         {
           "case": "args-33",
-          "cycles": 11431,
-          "stack": 5120
+          "cycles": 11395,
+          "stack": 1616
         },
         {
           "case": "args-4097",
-          "cycles": 11487,
-          "stack": 5120
+          "cycles": 11451,
+          "stack": 1616
         },
         {
           "case": "corrupt-0",
-          "cycles": 7784,
-          "stack": 5120
+          "cycles": 7756,
+          "stack": 1616
         },
         {
           "case": "corrupt-15",
-          "cycles": 9539,
-          "stack": 5120
+          "cycles": 9511,
+          "stack": 1616
         },
         {
           "case": "corrupt-31",
-          "cycles": 11411,
-          "stack": 5120
+          "cycles": 11383,
+          "stack": 1616
         },
         {
           "case": "owner-absent",
-          "cycles": 7784,
-          "stack": 5120
+          "cycles": 7756,
+          "stack": 1616
         },
         {
           "case": "two-group-inputs",
-          "cycles": 13800,
-          "stack": 5120
+          "cycles": 13764,
+          "stack": 1616
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "output-type-proxy-lock": {
-      "elf_bytes": 3264,
-      "elf_sha256": "2169307a57284fea2e45d251cf3f47e6f4569b7fcbfe02029a447cfd36812767",
+      "elf_bytes": 3280,
+      "elf_sha256": "9169691c3e2f6e9510df1c70262367e7cbe93bf5063905c95abd760265c429b8",
       "rows": [
         {
           "case": "matched",
-          "cycles": 9718,
-          "stack": 5136
+          "cycles": 9745,
+          "stack": 1664
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 9718,
-          "stack": 5136
+          "cycles": 9745,
+          "stack": 1664
         },
         {
           "case": "args-0",
-          "cycles": 1884,
-          "stack": 2528
+          "cycles": 1878,
+          "stack": 1360
         },
         {
           "case": "args-31",
-          "cycles": 1884,
-          "stack": 2528
+          "cycles": 1878,
+          "stack": 1360
         },
         {
           "case": "args-33",
-          "cycles": 9719,
-          "stack": 5136
+          "cycles": 9746,
+          "stack": 1664
         },
         {
           "case": "args-4097",
-          "cycles": 9775,
-          "stack": 5136
+          "cycles": 9802,
+          "stack": 1664
         },
         {
           "case": "corrupt-0",
-          "cycles": 6075,
-          "stack": 5136
+          "cycles": 6104,
+          "stack": 1664
         },
         {
           "case": "corrupt-15",
-          "cycles": 7830,
-          "stack": 5136
+          "cycles": 7859,
+          "stack": 1664
         },
         {
           "case": "corrupt-31",
-          "cycles": 9702,
-          "stack": 5136
+          "cycles": 9731,
+          "stack": 1664
         },
         {
           "case": "absent",
-          "cycles": 3639,
-          "stack": 3872
+          "cycles": 3668,
+          "stack": 1568
         },
         {
           "case": "both-sides",
-          "cycles": 9718,
-          "stack": 5136
+          "cycles": 9745,
+          "stack": 1664
         },
         {
           "case": "wrong-side",
-          "cycles": 3639,
-          "stack": 3872
+          "cycles": 3668,
+          "stack": 1568
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "single-use-lock": {
-      "elf_bytes": 3512,
-      "elf_sha256": "7e774ab4b6cdf681eb54949b48d1b40ce4e6e57265e98544ff1914adddca0994",
+      "elf_bytes": 3440,
+      "elf_sha256": "1f46dfc5104929ff6a00b38dc64779b14f7302cdc4cbc5ea5f8358a86d412c25",
       "rows": [
         {
           "case": "matched",
-          "cycles": 14184,
-          "stack": 3952
+          "cycles": 14148,
+          "stack": 1616
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 14184,
-          "stack": 3952
+          "cycles": 14148,
+          "stack": 1616
         },
         {
           "case": "args-0",
-          "cycles": 1946,
-          "stack": 2656
+          "cycles": 1918,
+          "stack": 1488
         },
         {
           "case": "args-35",
-          "cycles": 1946,
-          "stack": 2656
+          "cycles": 1918,
+          "stack": 1488
         },
         {
           "case": "args-37",
-          "cycles": 14186,
-          "stack": 3952
+          "cycles": 14150,
+          "stack": 1616
         },
         {
           "case": "args-4097",
-          "cycles": 14496,
-          "stack": 3952
+          "cycles": 14460,
+          "stack": 1616
         },
         {
           "case": "corrupt-0",
-          "cycles": 10541,
-          "stack": 3952
+          "cycles": 10513,
+          "stack": 1616
         },
         {
           "case": "corrupt-15",
-          "cycles": 12296,
-          "stack": 3952
+          "cycles": 12268,
+          "stack": 1616
         },
         {
           "case": "corrupt-31",
-          "cycles": 14168,
-          "stack": 3952
+          "cycles": 14140,
+          "stack": 1616
         },
         {
           "case": "index-low",
-          "cycles": 8039,
-          "stack": 3904
+          "cycles": 8011,
+          "stack": 1568
         },
         {
           "case": "index-high",
-          "cycles": 8039,
-          "stack": 3904
+          "cycles": 8011,
+          "stack": 1568
         },
         {
           "case": "other-since",
-          "cycles": 14184,
-          "stack": 3952
+          "cycles": 14148,
+          "stack": 1616
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "time-lock": {
-      "elf_bytes": 4600,
-      "elf_sha256": "3782fd1d924b01dd04bce6332a3923907c37381c0ad7b35024f2c934e80480a2",
+      "elf_bytes": 4528,
+      "elf_sha256": "0469bf1c42c7a7ede7cf9b936dd625151d8c7b6724ad7fdb33937832862d41ff",
       "rows": [
         {
           "case": "matched",
-          "cycles": 15187,
-          "stack": 5200
+          "cycles": 15151,
+          "stack": 1696
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 15187,
-          "stack": 5200
+          "cycles": 15151,
+          "stack": 1696
         },
         {
           "case": "args-0",
-          "cycles": 2218,
-          "stack": 2608
+          "cycles": 2190,
+          "stack": 1440
         },
         {
           "case": "args-39",
-          "cycles": 2218,
-          "stack": 2608
+          "cycles": 2190,
+          "stack": 1440
         },
         {
           "case": "args-41",
-          "cycles": 15188,
-          "stack": 5200
+          "cycles": 15152,
+          "stack": 1696
         },
         {
           "case": "args-4097",
-          "cycles": 15242,
-          "stack": 5200
+          "cycles": 15206,
+          "stack": 1696
         },
         {
           "case": "corrupt-0",
-          "cycles": 8189,
-          "stack": 5200
+          "cycles": 8161,
+          "stack": 1696
         },
         {
           "case": "corrupt-15",
-          "cycles": 9944,
-          "stack": 5200
+          "cycles": 9916,
+          "stack": 1696
         },
         {
           "case": "corrupt-31",
-          "cycles": 11816,
-          "stack": 5200
+          "cycles": 11788,
+          "stack": 1696
         },
         {
           "case": "owner-absent",
-          "cycles": 8189,
-          "stack": 5200
+          "cycles": 8161,
+          "stack": 1696
         },
         {
           "case": "owner-before-time",
-          "cycles": 8189,
-          "stack": 5200
+          "cycles": 8161,
+          "stack": 1696
         },
         {
           "case": "early",
-          "cycles": 15154,
-          "stack": 5200
+          "cycles": 15126,
+          "stack": 1696
         },
         {
           "case": "above",
-          "cycles": 15187,
-          "stack": 5200
+          "cycles": 15151,
+          "stack": 1696
         },
         {
           "case": "second-early",
-          "cycles": 19156,
-          "stack": 5200
+          "cycles": 19128,
+          "stack": 1696
         },
         {
           "case": "first-early",
-          "cycles": 18063,
-          "stack": 5200
+          "cycles": 18035,
+          "stack": 1696
         },
         {
           "case": "two-mature",
-          "cycles": 19189,
-          "stack": 5200
+          "cycles": 19153,
+          "stack": 1696
         },
         {
           "case": "relative-before",
-          "cycles": 15154,
-          "stack": 5200
+          "cycles": 15126,
+          "stack": 1696
         },
         {
           "case": "relative-equal",
-          "cycles": 15187,
-          "stack": 5200
+          "cycles": 15151,
+          "stack": 1696
         },
         {
           "case": "timestamp-before",
-          "cycles": 15182,
-          "stack": 5200
+          "cycles": 15154,
+          "stack": 1696
         },
         {
           "case": "timestamp-above",
-          "cycles": 15215,
-          "stack": 5200
+          "cycles": 15179,
+          "stack": 1696
         },
         {
           "case": "relative-absolute",
-          "cycles": 14906,
-          "stack": 5200
+          "cycles": 14870,
+          "stack": 1696
         },
         {
           "case": "different-metrics",
-          "cycles": 15103,
-          "stack": 5200
+          "cycles": 15067,
+          "stack": 1696
         },
         {
           "case": "epoch-number",
-          "cycles": 15351,
-          "stack": 5200
+          "cycles": 15323,
+          "stack": 1696
         },
         {
           "case": "epoch-before",
-          "cycles": 15551,
-          "stack": 5200
+          "cycles": 15523,
+          "stack": 1696
         },
         {
           "case": "epoch-above",
-          "cycles": 15584,
-          "stack": 5200
+          "cycles": 15548,
+          "stack": 1696
         },
         {
           "case": "epoch-equal",
-          "cycles": 15584,
-          "stack": 5200
+          "cycles": 15548,
+          "stack": 1696
         },
         {
           "case": "epoch-zero-length",
-          "cycles": 15593,
-          "stack": 5200
+          "cycles": 15557,
+          "stack": 1696
         },
         {
           "case": "epoch-fraction-max",
-          "cycles": 15551,
-          "stack": 5200
+          "cycles": 15523,
+          "stack": 1696
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     },
     "type-burn-lock": {
-      "elf_bytes": 3608,
-      "elf_sha256": "3dde5d881d62f826a48b5cee332354bfabfd33a8439e5394a4b793431b1a9f4a",
+      "elf_bytes": 3552,
+      "elf_sha256": "a9cc73893838726e85df9e78cd5dc7f7ff889410274c1dc268f23c8d424fe966",
       "rows": [
         {
           "case": "matched",
-          "cycles": 12708,
-          "stack": 5152
+          "cycles": 12787,
+          "stack": 1680
         },
         {
           "case": "opaque-witnesses",
-          "cycles": 12708,
-          "stack": 5152
+          "cycles": 12787,
+          "stack": 1680
         },
         {
           "case": "args-0",
-          "cycles": 1970,
-          "stack": 2544
+          "cycles": 1946,
+          "stack": 1376
         },
         {
           "case": "args-31",
-          "cycles": 1970,
-          "stack": 2544
+          "cycles": 1946,
+          "stack": 1376
         },
         {
           "case": "args-33",
-          "cycles": 12709,
-          "stack": 5152
+          "cycles": 12788,
+          "stack": 1680
         },
         {
           "case": "args-4097",
-          "cycles": 12765,
-          "stack": 5152
+          "cycles": 12844,
+          "stack": 1680
         },
         {
           "case": "corrupt-0",
-          "cycles": 7300,
-          "stack": 5152
+          "cycles": 7346,
+          "stack": 1680
         },
         {
           "case": "corrupt-15",
-          "cycles": 9055,
-          "stack": 5152
+          "cycles": 9101,
+          "stack": 1680
         },
         {
           "case": "corrupt-31",
-          "cycles": 10927,
-          "stack": 5152
+          "cycles": 10973,
+          "stack": 1680
         },
         {
           "case": "absent",
-          "cycles": 4864,
-          "stack": 3888
+          "cycles": 4910,
+          "stack": 1584
         },
         {
           "case": "both-sides",
-          "cycles": 18130,
-          "stack": 5152
+          "cycles": 18223,
+          "stack": 1680
         },
         {
           "case": "wrong-side",
-          "cycles": 4864,
-          "stack": 3888
+          "cycles": 4910,
+          "stack": 1584
         }
       ],
-      "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de"
+      "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e"
     }
   }
 }

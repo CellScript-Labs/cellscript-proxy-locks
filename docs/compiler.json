@@ -9,7 +9,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [],
     "effects": {
       "context_reads": [],
@@ -22,7 +22,7 @@
     "proof_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "proof_records": 0,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -36,7 +36,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
       "ckb-consensus-data-hash-field",
       "ckb-script-args-read",
@@ -49,7 +49,9 @@
       "cell-type-script-size:SourceView#0",
       "cell-data-hash-field:SourceView#0",
       "cell-type-script-args32-read:SourceView#0",
-      "cell-type-script-byte:SourceView#0"
+      "cell-type-script-byte:SourceView#0",
+      "source-group-output:GroupOutput#$for_index",
+      "cell-data-hash-field:SourceView#$for_index"
     ],
     "effects": {
       "context_reads": [
@@ -81,13 +83,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3784,
-    "elf_sha256": "4a1590ca2ea9e27208bdaf254c9985fc5aef550aabdc04a8599b72c01c68974d",
+    "elf_bytes": 3712,
+    "elf_sha256": "8dfa5377cf9c95bd2b7cc6692afc9501c3aea6260fd0f1c84a531d6eb8c3174e",
     "entry": "discover",
-    "proof_plan_sha256": "1e8e96962a375ef5e507698528a7c7933f964972776bab4f368083dc9efd75ac",
-    "proof_records": 12,
+    "proof_plan_sha256": "9b626367e127d86a905ced40e0112a1ec147d2631d70a710938c2705e03d13a2",
+    "proof_records": 14,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -101,25 +103,20 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
+      "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
       "source-input:Input#0",
       "cell-source-count:SourceView#0",
-      "cell-type-presence:SourceView#0",
-      "cell-type-hash-read:SourceView#0"
+      "source-input:Input#$for_index",
+      "cell-type-presence:SourceView#$for_index",
+      "cell-type-hash-read:SourceView#$for_index",
+      "cell-lock-script-byte:SourceView#0"
     ],
     "effects": {
       "context_reads": [
@@ -145,13 +142,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3264,
-    "elf_sha256": "ec2bff7db4b37faf1d7d008c996e89364ab0c03078cae212c28e52d8b0edc5e5",
+    "elf_bytes": 3168,
+    "elf_sha256": "9d27887082470d8120b9391b12affae30a8b1c194e75d2ad32c7e656b7dd9247",
     "entry": "input_type_proxy",
-    "proof_plan_sha256": "6705677fb8b2b6f2ca147f7dcd5e4f3a1630cdb45dc4a66c4ca5a042cd351f4a",
-    "proof_records": 17,
+    "proof_plan_sha256": "0356e2ade2c59dbccdde491ca5d049de9db46bc1a221c1decf3dc7bdd1dc47d5",
+    "proof_records": 12,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -165,24 +162,19 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
+      "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
       "source-input:Input#0",
       "cell-source-count:SourceView#0",
-      "cell-lock-hash-read:SourceView#0"
+      "source-input:Input#$for_index",
+      "cell-lock-hash-read:SourceView#$for_index",
+      "cell-lock-script-byte:SourceView#0"
     ],
     "effects": {
       "context_reads": [
@@ -208,13 +200,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 2992,
-    "elf_sha256": "bc76689bbbdd8cff7ab1ce2609d1033e72ce7035a8035b6d24a782f1ae788640",
+    "elf_bytes": 2872,
+    "elf_sha256": "5fa4d0525fac45398cbf5a57233c0967ba9dc75ee482fe1c879d822952be1202",
     "entry": "lock_proxy",
-    "proof_plan_sha256": "04972408f0167034fdda78ac667e70260b727d94dcd68a7d441b274b07bf32a1",
-    "proof_records": 16,
+    "proof_plan_sha256": "a12715b88cf2853b63508e31cdc66923a56de76925c52f66982570712453253b",
+    "proof_records": 11,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -228,25 +220,20 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
+      "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
       "source-output:Output#0",
       "cell-source-count:SourceView#0",
-      "cell-type-presence:SourceView#0",
-      "cell-type-hash-read:SourceView#0"
+      "source-output:Output#$for_index",
+      "cell-type-presence:SourceView#$for_index",
+      "cell-type-hash-read:SourceView#$for_index",
+      "cell-lock-script-byte:SourceView#0"
     ],
     "effects": {
       "context_reads": [
@@ -272,13 +259,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3264,
-    "elf_sha256": "2169307a57284fea2e45d251cf3f47e6f4569b7fcbfe02029a447cfd36812767",
+    "elf_bytes": 3168,
+    "elf_sha256": "f2acc7aa5866e01a3cc49f95aad427fe4835ab998ea108e9bbfb7b95fb3425c0",
     "entry": "output_type_proxy",
-    "proof_plan_sha256": "dc630b165b8dfccd721e4f8a3eb4ef03dd581daf8809f2d911f55c9ce3be9193",
-    "proof_records": 17,
+    "proof_plan_sha256": "9636fd5d9f812662b5c1bc4e1122259aea918086f45f399ba6526e851c0cf11c",
+    "proof_records": 12,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -292,7 +279,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
@@ -300,20 +287,12 @@
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
+      "cell-lock-script-byte:SourceView#0",
       "source-input:Input#0",
       "cell-source-count:SourceView#0",
-      "input-out-point-index:SourceView#0",
-      "input-out-point-tx-hash-read:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0"
+      "source-input:Input#$for_index",
+      "input-out-point-index:SourceView#$for_index",
+      "input-out-point-tx-hash-read:SourceView#$for_index"
     ],
     "effects": {
       "context_reads": [
@@ -339,13 +318,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3512,
-    "elf_sha256": "7e774ab4b6cdf681eb54949b48d1b40ce4e6e57265e98544ff1914adddca0994",
+    "elf_bytes": 3360,
+    "elf_sha256": "05e1366adbc5cdc7687721e3bdbc47d128708e751ce3b7112e1d8f31e86ac2f5",
     "entry": "single_use",
-    "proof_plan_sha256": "9a8be61814b1e3586da414af26d825e6112dac3d2ec7a86acf77800cf0d91b9d",
-    "proof_records": 20,
+    "proof_plan_sha256": "30fa4b6b9f60fbe6e52fd258174118ecab375c83c2770c22669998e6a84c0c1c",
+    "proof_records": 12,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -359,32 +338,22 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
       "ckb-input-since",
+      "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
-      "cell-source-count:SourceView#0",
-      "input-since-at:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
       "source-input:Input#0",
       "cell-source-count:SourceView#0",
-      "cell-lock-hash-read:SourceView#0",
-      "ckb-serialized-script-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0"
+      "source-input:Input#$for_index",
+      "cell-lock-hash-read:SourceView#$for_index",
+      "cell-lock-script-byte:SourceView#0",
+      "source-group-input:GroupInput#$for_index",
+      "input-since-at:SourceView#$for_index"
     ],
     "effects": {
       "context_reads": [
@@ -422,13 +391,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 4496,
-    "elf_sha256": "2f5b7db2feaef4e7e4410d9d6dd274377d37e29549237525e16753830d7d3711",
+    "elf_bytes": 4312,
+    "elf_sha256": "0e375a4465644afcb2e262dc1a724cb12898699b10969cf815efea2acbebf983",
     "entry": "time_lock",
-    "proof_plan_sha256": "1c6164b0de80d1cf2be048a947ef59f8726101dc7decd084977da63cf1676e16",
-    "proof_records": 24,
+    "proof_plan_sha256": "bcb7de62e099eac471e0997ed8b2b6d732d43bd39d7bffcc3cb8f6fd9a8dc6f2",
+    "proof_records": 14,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -442,32 +411,26 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "covered_runtime_features": [
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
       "source-group-input:GroupInput#0",
       "cell-lock-script-size:SourceView#0",
+      "source-input:Input#0",
+      "cell-source-count:SourceView#0",
+      "source-output:Output#0",
+      "source-input:Input#$for_index",
+      "source-output:Output#$for_index",
+      "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
       "ckb-source-view",
+      "cell-type-presence:SourceView#n/a",
+      "cell-type-hash-read:SourceView#n/a",
       "source-group-input:GroupInput#0",
-      "cell-lock-script-byte:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-input:Input#0",
-      "cell-source-count:SourceView#0",
-      "cell-type-presence:SourceView#0",
-      "cell-type-hash-read:SourceView#0",
-      "ckb-script-ref-read",
-      "ckb-source-cell-fields",
-      "ckb-source-view",
-      "source-output:Output#0",
-      "cell-source-count:SourceView#0",
-      "cell-type-presence:SourceView#0",
-      "cell-type-hash-read:SourceView#0"
+      "cell-lock-script-byte:SourceView#0"
     ],
     "effects": {
       "context_reads": [
@@ -505,13 +468,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3608,
-    "elf_sha256": "3dde5d881d62f826a48b5cee332354bfabfd33a8439e5394a4b793431b1a9f4a",
+    "elf_bytes": 3464,
+    "elf_sha256": "67ae3098577e656940df74047940a3a43d7e215e92ceea6f01fbaef40cb2178a",
     "entry": "type_burn",
-    "proof_plan_sha256": "ec7530bd589275f88ef6a9fc4101bede187e8f688b94403a75c3cfd0cf34bb13",
-    "proof_records": 24,
+    "proof_plan_sha256": "509eccb522bab9640051eb9d17e503bdddec360cac1a42d9c05673891c7280f8",
+    "proof_records": 18,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "af039ed4d33d942cd34cf6a6c9b1a2316aad92bdbe090a7005ba5a06760978de",
+    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   }

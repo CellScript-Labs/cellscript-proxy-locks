@@ -1,11 +1,13 @@
 # Disposable CKB trials
 
-[Public archive](signed.json) · [Research archive](../research/admission/signed.json)
+[Public archive](signed.json) · [Historical research archive](../research/admission/signed.json)
 · [node implementation](../node/src/main.rs) · [replay](../node/src/receipts.rs)
 
 Each archive records a separate `ckb_integration_test` chain on
 [CKB f7fa443](https://github.com/nervosnetwork/ckb/tree/f7fa4436737756f97a24e254f22c13a36316ecea).
-The tested executable is CKB 0.207.0 with SHA-256
+The default trial uses CKB 0.207.0 with SHA-256
+`4920513cd602d55393c860a20502a1b20b472a8d5b81d06f63579933585c21bb`.
+The historical trial records the prior build
 `1324c336361f7293914cccd691ce9fe249a122b49a02800d82607a49c6f9644b`.
 Both trials deploy the pinned [Zig reference build](reference.sha256).
 Git revision `049bae1` retains the previous system-Clang receipts.
@@ -49,7 +51,7 @@ data commitment. All except the unsigned case are freshly signed. Each
 must fail at the planned group, code hash and exit code during node
 dry-run. The positive cases pass ordinary `send_transaction`, reach
 committed status and consume their inputs. The test replays all six
-signed transactions from each archive, recovers signatures, checks
+signed transactions from the selected archive, recovers signatures, checks
 transaction hashes and block transaction roots, matches group cycle
 totals and verifies the rejection groups. Five mutated archive fields
 exercise drift detection. These are local block receipts. The archive
@@ -64,9 +66,9 @@ cost of secp256k1 recovery.
 
 | Chain | Trial | Whole creation | Whole spend | Proxy and Type spend groups |
 | --- | --- | ---: | ---: | ---: |
-| 1f465296 | Rust | 1,713,644 | 1,863,157 | 139,226 |
-| 1f465296 | CellScript | 1,705,927 | 1,828,844 | 98,582 |
-| 1f465296 | Mixed | 1,713,111 | 1,804,543 | 106,638 |
+| e98a6b3c | Rust | 1,733,170 | 1,849,489 | 139,226 |
+| e98a6b3c | CellScript | 1,714,893 | 1,801,787 | 98,163 |
+| e98a6b3c | Mixed | 1,722,178 | 1,810,092 | 106,341 |
 | c4a998a8 | Rust | 1,690,343 | 1,845,390 | 139,226 |
 | c4a998a8 | CellScript | 1,698,088 | 1,809,119 | 98,279 |
 | c4a998a8 | Mixed | 1,713,075 | 1,823,317 | 106,499 |
@@ -84,4 +86,5 @@ The second creates a new disposable chain and leaves receipts under
 native build prerequisites and Rust 1.95.0. The script then builds a
 local executable under `target/ckb-host`. Follow
 [the admission procedure](../research/admission/README.md) to rerun the
-second archive and optional research-node deployment.
+same signed archive in both SDK modes. The c4a998a8 rows describe
+archived measurements at the prior [translation revision](../research/current/translation.rev).

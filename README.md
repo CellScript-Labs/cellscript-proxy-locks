@@ -1,6 +1,6 @@
 # CKB Proxy Locks in CellScript
 
-**[0.40 deployment replay](research/current/)** · Each assurance mode rebuilt 4 signed transactions exactly. The 7 ELF files shrank in total by 432 bytes.
+**[0.40 deployment replay](research/admission/)** · Each assurance mode rebuilt four signed transactions exactly. The seven deployed ELFs total 24,056 bytes.
 
 An independent [Grand Translation](NOTICE.md) implementation of
 [ckb-devrel/ckb-proxy-locks at 38b7e1d](https://github.com/ckb-devrel/ckb-proxy-locks/tree/38b7e1df19828f2203c01b30340be26691b70d7a)
@@ -72,13 +72,12 @@ for limits and proposed follow-ups.
 
 ## Signed transactions and composition
 
-Two disposable local CKB chains each committed three signed creations
-and three signed spends. Each chain rejected 15 additional dry-run
-controls. The mixed spend combines three Rust Locks with three
-CellScript Locks and two CellScript Type groups under one secp256k1
-signature. [Signed evidence](docs/SIGNED.md) covers the public compiler
-and the separately deployed research build. Both assurance modes at
-`c4a998a8` reconstructed the complete signed bytes in all four native
-and mixed transactions. See [Recipe and ProtocolBundle](research/admission/README.md)
-for the admission boundary, controls and a checkout example using the
-full public compiler commit hash.
+A disposable local CKB chain committed three signed creations and three
+signed spends and rejected 15 dry-run controls. The mixed spend combines
+three Rust Locks with three CellScript Locks and two CellScript Type groups
+under one secp256k1 signature. Both assurance modes reconstructed the
+complete signed bytes of all four native and mixed transactions. See the
+[signed measurements](docs/SIGNED.md) and [admission procedure](research/admission/README.md).
+Run `./research/admission/replay.sh` with Node.js 22.18.0.
+
+The [earlier deployment](research/current/) uses a separate checkout with its original compiler and signed transactions.

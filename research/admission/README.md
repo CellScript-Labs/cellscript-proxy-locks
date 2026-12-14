@@ -1,7 +1,7 @@
 # Recipe and ProtocolBundle admission
 
-The [evidence](evidence.json) binds the [signed research archive](signed.json)
-to [compiler c4a998a8](compiler.rev), [SDK 1fbf3d4c](sdk.rev), the
+The [evidence](evidence.json) binds the [signed archive](../../docs/signed.json)
+to [compiler e98a6b3c](compiler.rev), [SDK 1fbf3d4c](sdk.rev), the
 [frozen package](package/Cell.lock) and [the original source](../../src/proxy.cell).
 The two assurance modes compile each of seven entries independently.
 For every entry the executable bytes must agree. The ordinary Developer
@@ -11,13 +11,10 @@ the matching generated TypeScript builder manifests.
 
 ## Deployment and replay
 
-The six conditional Lock binaries change at this compiler revision.
-Discovery stays byte-identical. The seven programs total 24,496 bytes
-against 24,920 on [the public pin](../../compiler.rev). All 93 runtime
-proof entries have zero strict issues. ProofPlan counts from different
-compiler revisions have different granularity. They do not measure
-semantic coverage. The research chain uses a freshly deployed set and
-its own signed inputs for every comparison.
+The six Locks and discovery Type total 24,056 bytes. The admission
+runner requires each ELF to match the [default build](../../compiler.rev)
+and the signed deployment. All 93 runtime records have zero strict issues.
+The [historical archive](signed.json) belongs to the prior deployment.
 
 Each Recipe binds the actual input and output positions. Every selected
 group has a named child entry referring to its parent transaction's
@@ -44,26 +41,11 @@ dependency order, a wrong Recipe port and mixing assurance evidence.
 
 ## Reproduce
 
-From the repository root, fetch [public commit c4a998a8](https://github.com/CellScript-Labs/CellScript/commit/c4a998a866828cec0de1178e6cda8c3317b345a0)
-by its full hash. The detached checkout is independent of the current
-branch tip. The replay script fetches the pinned Rust SDK. To reuse
-a local SDK checkout containing the exact revision, pass its path as
-the second argument.
-
-```sh
-pin=$(cat research/admission/compiler.rev)
-compiler="$PWD/.deps/CellScript-$pin"
-git init --quiet "$compiler"
-git -C "$compiler" fetch --depth=1 --no-tags https://github.com/CellScript-Labs/CellScript.git "$pin"
-git -C "$compiler" checkout --quiet --detach "$pin"
-test "$(git -C "$compiler" rev-parse HEAD)" = "$pin"
-./research/admission/replay.sh "$compiler"
-```
-
-The pinned archives are extracted into `target/admission-deps`. Generated
-artifacts, manifests and full admission inputs go to
-`target/admission-review`. Ordinary CI uses the independent
-public baseline.
+Run `./research/admission/replay.sh` from the root with Node.js 22.18.0.
+The script checks the compiler pins, verifies dependencies in `.deps`,
+replays the signed transactions and compares the generated ledger with
+[evidence.json](evidence.json). Generated outputs go to
+`target/admission-review`. CI runs the same command.
 
 For an optional fresh chain, run `./scripts/node.sh --admission` after
 replay with the [node prerequisites](../../docs/SIGNED.md). The driver
