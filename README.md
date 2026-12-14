@@ -1,5 +1,7 @@
 # CKB Proxy Locks in CellScript
 
+[Signed replay on 0.40](research/checked-v17/) covers 8 entries and 93 proof records in each admission mode. Both modes passed 31 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
+
 **[0.40 deployment replay](research/admission/)** · Each assurance mode rebuilt four signed transactions exactly. The seven deployed ELFs total 24,056 bytes.
 
 An independent [Grand Translation](NOTICE.md) implementation of

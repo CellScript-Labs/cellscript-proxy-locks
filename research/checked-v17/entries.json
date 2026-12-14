@@ -1,0 +1,146 @@
+[
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "lock_proxy",
+    "entry": "src_proxy.cell-lock_proxy",
+    "scope": "proxy-locks",
+    "bytes": 2512,
+    "elf": "df7a27efec77c5278665ed52e6a04531107185bee6a80d3cdbede97a76064040",
+    "effects": "4f04c01c4f97bef5a9740cd367bd4da3a8d17327e85f2d4e7b2d9d38a3470434",
+    "plans": 11,
+    "proof": "058eefe1af70efddf0737f235bff4e88d7b91637fa8f26a9d9af4029101910ed",
+    "selectors": "482ef21d2d13209184cd7951e49691d678f14e02edc537dea10b49e9d87e0865",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "input_type_proxy",
+    "entry": "src_proxy.cell-input_type_proxy",
+    "scope": "proxy-locks",
+    "bytes": 2856,
+    "elf": "a020c9c1a6c6ef890053c0d064509fde84f08d9f8e8880469c40dde26bd3d1b2",
+    "effects": "9fd5f4bd25a18558a6ff877bbcb0373e139dcba487294863b4a11321d5f16dc4",
+    "plans": 12,
+    "proof": "11948c8c876c50f43134fec697bf06fde74e9f16911183ad1bda191897b23b18",
+    "selectors": "9760eede4ed33334513311029d984f083ddffad89382e930475c1ed077d175f5",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "output_type_proxy",
+    "entry": "src_proxy.cell-output_type_proxy",
+    "scope": "proxy-locks",
+    "bytes": 2856,
+    "elf": "2514f14b80270f8849ba0b932e21b4bc446a5d7391c615b21a2a303552a7bae4",
+    "effects": "8ea2576fbf099fd2d6c8960c3c24d8cf752f3f852dbe7f9bda61a913eddbe7dc",
+    "plans": 12,
+    "proof": "e7eaa6e7941f8f5a8396945811eb7d3b33cec75f60e36779e2e73b831f254354",
+    "selectors": "cf2782a7d21d538be943c8ac5e0f2d1257f571692695cb2bcf7502b6faf701c6",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "type_burn",
+    "entry": "src_proxy.cell-type_burn",
+    "scope": "proxy-locks",
+    "bytes": 3152,
+    "elf": "902e37e40493cd09a128a77e7d10732a00c8fecc7e47a5d839109f2b784578f2",
+    "effects": "1472064846d3c40e56b6ab12a4a1d3cbfb30077f139566ecc270af39c5205d74",
+    "plans": 18,
+    "proof": "af626cb219a02f25d52b4afcbb8a2cc29d1b0391c8021e1c18d1431ba3317bab",
+    "selectors": "0348004ee6788d5cf692f1134c8ad635ba3c7ec365c92cc2591c732ca72a2820",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "single_use",
+    "entry": "src_proxy.cell-single_use",
+    "scope": "proxy-locks",
+    "bytes": 3016,
+    "elf": "66c2395e3dda7963711e70e6ae3e91ca9b0a7eeca208c958938894cf0e1d4484",
+    "effects": "00aac5d14186b1ab38961714593fcef00bd58afc4b8b03e06a3998e9b82b7e22",
+    "plans": 12,
+    "proof": "14968ccbe0d78306a8a11299036b679045d0f04d88e79689bf3ecc037602c627",
+    "selectors": "cb3232e3a068f33736a7a3c7290aa0dd68c4c0f768402de4d2b02d427cac3402",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "time_lock",
+    "entry": "src_proxy.cell-time_lock",
+    "scope": "proxy-locks",
+    "bytes": 3960,
+    "elf": "b4b8bd279de949b961ab3d7f366d7a968cc1ffd5ac1071db8427d57109f94d5c",
+    "effects": "1cfa501c17035422c33f2d96f32ccbc1ae6caea823890ef771181c27d8a4ac85",
+    "plans": 14,
+    "proof": "fa44de4e0f56946374746e33d761f58d13d25d4fe515168feb0e1aef77b689f0",
+    "selectors": "25d5b9362f795e809933f998a903f8801edf943fba5077923a87986edb2cd1bc",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "action",
+    "name": "discover",
+    "entry": "src_proxy.cell-discover",
+    "scope": "proxy-locks",
+    "bytes": 3352,
+    "elf": "1955dfd91d2505c3ac3eaaeec21b294b64fcf6fbf6a6f43ed84b16b364170144",
+    "effects": "fe24858a05359934af967168334beca14d0aa3ff1b6b31bfa767aa0b52f39050",
+    "plans": 14,
+    "proof": "06577f9bf9f82363323bbc04c36327544fecfaa0b33af3ba9d61b94776429e93",
+    "selectors": "585a0ae87b80820ae03a16565d67f762f5e997664a58000429bd683036af2f7e",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  },
+  {
+    "path": "src/proxy.cell",
+    "kind": "lock",
+    "name": "test_only",
+    "entry": "src_proxy.cell-test_only",
+    "scope": "proxy-locks",
+    "bytes": 656,
+    "elf": "56dacfb7724d435793ff1122df48c2f0f900f10af6cb6eb320ea21888952f773",
+    "effects": "0764316334ae091a76fb3007592b2bdb087d488f6d1853425e8abc10c5b57b1f",
+    "plans": 0,
+    "proof": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "selectors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  }
+]
