@@ -57,7 +57,12 @@ pub fn compile(name: &str, entry: &str, src: &str, dir: &Utf8Path, diagnostics: 
     assert!(entry == "test_only" || !plan.is_empty());
     for item in plan {
         assert!(item.on_chain_checked);
-        assert_eq!(item.status, "ckb-runtime");
+        if item.category == "failure-abi" {
+            assert_eq!(item.status, "checked");
+            assert!(item.feature.starts_with("proxy_locks::proxy::ProxyError::"));
+        } else {
+            assert_eq!(item.status, "ckb-runtime");
+        }
         assert_eq!(item.codegen_coverage_status, "covered");
     }
     let effects = if entry == "discover" {

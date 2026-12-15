@@ -9,7 +9,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [],
     "effects": {
       "context_reads": [],
@@ -22,7 +22,7 @@
     "proof_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "proof_records": 0,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -36,7 +36,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-consensus-data-hash-field",
       "ckb-script-args-read",
@@ -51,7 +51,12 @@
       "cell-type-script-args32-read:SourceView#0",
       "cell-type-script-byte:SourceView#0",
       "source-group-output:GroupOutput#$for_index",
-      "cell-data-hash-field:SourceView#$for_index"
+      "cell-data-hash-field:SourceView#$for_index",
+      "proxy_locks::proxy::ProxyError::InvalidArguments",
+      "proxy_locks::proxy::ProxyError::InvalidArguments",
+      "proxy_locks::proxy::ProxyError::ValidationFailed",
+      "proxy_locks::proxy::ProxyError::ValidationFailed",
+      "proxy_locks::proxy::ProxyError::ValidationFailed"
     ],
     "effects": {
       "context_reads": [
@@ -83,13 +88,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3712,
-    "elf_sha256": "8dfa5377cf9c95bd2b7cc6692afc9501c3aea6260fd0f1c84a531d6eb8c3174e",
+    "elf_bytes": 3360,
+    "elf_sha256": "1f81b77584cb0f7a458b0be80b20ad89428ad9e1226205644b62afc4d64aeecf",
     "entry": "discover",
-    "proof_plan_sha256": "9b626367e127d86a905ced40e0112a1ec147d2631d70a710938c2705e03d13a2",
-    "proof_records": 14,
+    "proof_plan_sha256": "47d1c6b1d0e1ca23dbf5247c7ce4f3d3dc711f1f791f09f394c3606ccfc2267e",
+    "proof_records": 19,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -103,7 +108,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-script-ref-read",
       "ckb-serialized-script-read",
@@ -116,7 +121,9 @@
       "source-input:Input#$for_index",
       "cell-type-presence:SourceView#$for_index",
       "cell-type-hash-read:SourceView#$for_index",
-      "cell-lock-script-byte:SourceView#0"
+      "cell-lock-script-byte:SourceView#0",
+      "proxy_locks::proxy::ProxyError::Encoding",
+      "proxy_locks::proxy::ProxyError::ValidationFailed"
     ],
     "effects": {
       "context_reads": [
@@ -142,13 +149,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3168,
-    "elf_sha256": "9d27887082470d8120b9391b12affae30a8b1c194e75d2ad32c7e656b7dd9247",
+    "elf_bytes": 2872,
+    "elf_sha256": "aa4191806327fb24ff4dcf4ae12ecef3fde97aceac861a4841672b40a4a51d7e",
     "entry": "input_type_proxy",
-    "proof_plan_sha256": "0356e2ade2c59dbccdde491ca5d049de9db46bc1a221c1decf3dc7bdd1dc47d5",
-    "proof_records": 12,
+    "proof_plan_sha256": "3d1e94a741678e065456942e99767d88a9d21e3119eaa17db14483c9690d739e",
+    "proof_records": 14,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -162,7 +169,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-script-ref-read",
       "ckb-serialized-script-read",
@@ -174,7 +181,9 @@
       "cell-source-count:SourceView#0",
       "source-input:Input#$for_index",
       "cell-lock-hash-read:SourceView#$for_index",
-      "cell-lock-script-byte:SourceView#0"
+      "cell-lock-script-byte:SourceView#0",
+      "proxy_locks::proxy::ProxyError::Encoding",
+      "proxy_locks::proxy::ProxyError::ValidationFailed"
     ],
     "effects": {
       "context_reads": [
@@ -200,13 +209,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 2872,
-    "elf_sha256": "5fa4d0525fac45398cbf5a57233c0967ba9dc75ee482fe1c879d822952be1202",
+    "elf_bytes": 2528,
+    "elf_sha256": "efdb7287e8ea7b88c2a1ce723a0dc7495f3214ade181fd75647137d7effd72ab",
     "entry": "lock_proxy",
-    "proof_plan_sha256": "a12715b88cf2853b63508e31cdc66923a56de76925c52f66982570712453253b",
-    "proof_records": 11,
+    "proof_plan_sha256": "c19ced53b768f80dd1ab3933b2a46137ec7af172b054eb80dee637769db28f0a",
+    "proof_records": 13,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -220,7 +229,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-script-ref-read",
       "ckb-serialized-script-read",
@@ -233,7 +242,9 @@
       "source-output:Output#$for_index",
       "cell-type-presence:SourceView#$for_index",
       "cell-type-hash-read:SourceView#$for_index",
-      "cell-lock-script-byte:SourceView#0"
+      "cell-lock-script-byte:SourceView#0",
+      "proxy_locks::proxy::ProxyError::Encoding",
+      "proxy_locks::proxy::ProxyError::ValidationFailed"
     ],
     "effects": {
       "context_reads": [
@@ -259,13 +270,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3168,
-    "elf_sha256": "f2acc7aa5866e01a3cc49f95aad427fe4835ab998ea108e9bbfb7b95fb3425c0",
+    "elf_bytes": 2872,
+    "elf_sha256": "03cef9fd2b833199cc3b2ebb0cd63a6bacad5cdb605f289ea8f9db55ba2b77a6",
     "entry": "output_type_proxy",
-    "proof_plan_sha256": "9636fd5d9f812662b5c1bc4e1122259aea918086f45f399ba6526e851c0cf11c",
-    "proof_records": 12,
+    "proof_plan_sha256": "8304564c12751da8487ec69d56e63174e38c69a5db2d62832645dd4f56fd5382",
+    "proof_records": 14,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -279,7 +290,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
@@ -292,7 +303,9 @@
       "cell-source-count:SourceView#0",
       "source-input:Input#$for_index",
       "input-out-point-index:SourceView#$for_index",
-      "input-out-point-tx-hash-read:SourceView#$for_index"
+      "input-out-point-tx-hash-read:SourceView#$for_index",
+      "proxy_locks::proxy::ProxyError::Encoding",
+      "proxy_locks::proxy::ProxyError::MissingRequiredInput"
     ],
     "effects": {
       "context_reads": [
@@ -318,13 +331,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3360,
-    "elf_sha256": "05e1366adbc5cdc7687721e3bdbc47d128708e751ce3b7112e1d8f31e86ac2f5",
+    "elf_bytes": 3032,
+    "elf_sha256": "713cb9e9d78fc39823f816da98aedd6a2925191998d028346a3e6d9facbf6a31",
     "entry": "single_use",
-    "proof_plan_sha256": "30fa4b6b9f60fbe6e52fd258174118ecab375c83c2770c22669998e6a84c0c1c",
-    "proof_records": 12,
+    "proof_plan_sha256": "5e0ce5180430efadf58f74a8e8cedcf70e057db0efc5c488bb32e95d25d58c0e",
+    "proof_records": 14,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -338,7 +351,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-input-since",
       "ckb-script-ref-read",
@@ -353,7 +366,10 @@
       "cell-lock-hash-read:SourceView#$for_index",
       "cell-lock-script-byte:SourceView#0",
       "source-group-input:GroupInput#$for_index",
-      "input-since-at:SourceView#$for_index"
+      "input-since-at:SourceView#$for_index",
+      "proxy_locks::proxy::ProxyError::InvalidArguments",
+      "proxy_locks::proxy::ProxyError::MissingRequiredInput",
+      "proxy_locks::proxy::ProxyError::ValidationFailed"
     ],
     "effects": {
       "context_reads": [
@@ -391,13 +407,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 4312,
-    "elf_sha256": "0e375a4465644afcb2e262dc1a724cb12898699b10969cf815efea2acbebf983",
+    "elf_bytes": 4016,
+    "elf_sha256": "019187346a53babd7dffb7dcff9a25099c52fc938c021d4aee8637a89d39bdfb",
     "entry": "time_lock",
-    "proof_plan_sha256": "bcb7de62e099eac471e0997ed8b2b6d732d43bd39d7bffcc3cb8f6fd9a8dc6f2",
-    "proof_records": 14,
+    "proof_plan_sha256": "c537209cc088d6dd0856a3c25c0d4b67325fc8c0cfcf1a22e75604d7525885e5",
+    "proof_records": 17,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   },
@@ -411,7 +427,7 @@
       "typed_semantics": "verified",
       "version": "0.33.0-alpha.2"
     },
-    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
+    "compiler": "ff66ab053e07440c522b0b68929be8cb2570d69d",
     "covered_runtime_features": [
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
@@ -423,6 +439,8 @@
       "source-output:Output#0",
       "source-input:Input#$for_index",
       "source-output:Output#$for_index",
+      "proxy_locks::proxy::ProxyError::Encoding",
+      "proxy_locks::proxy::ProxyError::ValidationFailed",
       "ckb-script-ref-read",
       "ckb-serialized-script-read",
       "ckb-source-cell-fields",
@@ -468,13 +486,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 3464,
-    "elf_sha256": "67ae3098577e656940df74047940a3a43d7e215e92ceea6f01fbaef40cb2178a",
+    "elf_bytes": 3168,
+    "elf_sha256": "22525974e6ff4b097878f50f60c9320fed6876b8bf1eae0883646b2fb6506fb3",
     "entry": "type_burn",
-    "proof_plan_sha256": "509eccb522bab9640051eb9d17e503bdddec360cac1a42d9c05673891c7280f8",
-    "proof_records": 18,
+    "proof_plan_sha256": "975630dfe60600e23851874f574b5e2f9cc0472d940f639fd933bc7549b6d238",
+    "proof_records": 20,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1b88e5506007359df23517b3fc038be9bab68a5f908cbaeb4e57a56b3cc8bb4e",
+    "source_sha256": "55d899d2dea470623bb79af483c306e8ef3c8bef975963a475693127a6429463",
     "strict_issues": 0,
     "upstream": "38b7e1df19828f2203c01b30340be26691b70d7a"
   }

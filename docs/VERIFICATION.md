@@ -22,7 +22,7 @@ both sets of identifiers. The local VM runs compare new Data2 installations
 of the source rebuilds with the CellScript artifacts. They establish
 neither mainnet identity nor compatibility with an existing code Cell.
 
-[Compiler evidence](compiler.json) records 93 strict runtime records
+[Compiler evidence](compiler.json) records 111 strict runtime records
 across seven conditional programs. The testing utility contributes zero.
 All eight checked bundles have zero strict findings. Independent binding,
 structure, lowering, typed semantics and EffectFacts checks are compiler
@@ -44,23 +44,23 @@ the maximum observed stack-pointer descent in bytes.
 | Program | Pairs | Accepted | Different exits | Cycles | ELF bytes | Stack |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | always-success | 2 | 2 | 0 | 1,284 / 1,252 | 1,384 / 656 | 0 / 16 |
-| easy-to-discover-type | 12 | 5 | 0 | 220,754 / 83,595 | 25,800 / 3,712 | 1,008 / 2,016 |
-| input-type-proxy-lock | 12 | 5 | 7 | 222,742 / 94,073 | 25,792 / 3,168 | 1,008 / 1,648 |
-| lock-proxy-lock | 11 | 5 | 6 | 208,845 / 98,855 | 25,736 / 2,872 | 976 / 1,632 |
-| output-type-proxy-lock | 12 | 5 | 7 | 215,512 / 82,723 | 25,792 / 3,168 | 1,008 / 1,648 |
-| single-use-lock | 12 | 5 | 7 | 240,744 / 127,233 | 26,272 / 3,360 | 992 / 1,744 |
-| time-lock | 28 | 13 | 13 | 537,560 / 377,520 | 26,608 / 4,312 | 992 / 2,112 |
-| type-burn-lock | 12 | 4 | 8 | 244,902 / 109,967 | 26,264 / 3,464 | 960 / 1,760 |
+| easy-to-discover-type | 12 | 5 | 0 | 220,754 / 73,271 | 25,800 / 3,360 | 1,008 / 2,016 |
+| input-type-proxy-lock | 12 | 5 | 0 | 222,742 / 79,322 | 25,792 / 2,872 | 1,008 / 1,648 |
+| lock-proxy-lock | 11 | 5 | 0 | 208,845 / 80,727 | 25,736 / 2,528 | 976 / 1,632 |
+| output-type-proxy-lock | 12 | 5 | 0 | 215,512 / 67,792 | 25,792 / 2,872 | 1,008 / 1,648 |
+| single-use-lock | 12 | 5 | 0 | 240,744 / 94,983 | 26,272 / 3,032 | 992 / 1,760 |
+| time-lock | 28 | 13 | 0 | 537,560 / 326,176 | 26,608 / 4,016 | 992 / 2,128 |
+| type-burn-lock | 12 | 4 | 0 | 244,902 / 94,040 | 26,264 / 3,168 | 960 / 1,760 |
 
-All 101 verdicts agree. This sample totals 1,892,343 / 975,218 group
-cycles. All eight ELFs together use 183,648 / 24,712 bytes. With one
+All 101 numeric exits agree, including 57 rejections. This sample totals 1,892,343 / 817,563 group
+cycles. All eight ELFs together use 183,648 / 22,504 bytes. With one
 untyped code Cell per ELF and a 20-byte Lock argument, minimum occupied
-capacity is 184,136 / 25,200 CKB. Actual deployments may reserve more.
+capacity is 184,136 / 22,992 CKB. Actual deployments may reserve more.
 Maximum unique guest-page footprint is 573,440 / 12,288 bytes.
 This VM observer counts guest pages touched during execution. Host RSS,
 heap allocations and stack depth measure different quantities.
 
-The single 161-line CellScript module shares scans and prefix comparison
+The single 184-line CellScript module shares scans and prefix comparison
 between entries. Upstream `contracts/*/src/*.rs` totals 606 physical
 lines, including Rust entry and error plumbing. These counts include
 comments and blanks and exclude harnesses, libraries and generated code.
@@ -87,12 +87,9 @@ conversion overflow is guarded in the translation. Malformed encodings and
 every arithmetic boundary have not been exhaustively covered.
 
 [Controlled variants](controls.json) rerun the same normalized fixtures.
-Disabling inlining for time-lock changes 4,312 bytes to 4,528 and 377,520
-cycles to 381,389, while reducing observed stack from 2,112 to 1,696 bytes.
-Discovery stays unchanged. All six Locks use more cycles without inlining.
-An exact 32-byte fast path costs 712 to 800 extra bytes. It helps the
-three Type-based scans, while adding overhead to the other three Locks.
-The shared prefix comparison avoids that branch and accepts extended
+With inlining disabled the time Lock uses 4,304 ELF bytes,
+245,382 group cycles and 1,664 bytes of peak stack. A second control
+specializes the exact 32-byte case. The shared prefix comparison avoids that branch and accepts extended
 layouts. These results characterize the selected fixtures and compiler
 pin. They are not traffic-weighted averages or a general zero-cost claim.
 

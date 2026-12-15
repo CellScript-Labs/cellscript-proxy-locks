@@ -1,8 +1,8 @@
 # CKB Proxy Locks in CellScript
 
-[Signed replay on 0.40](research/checked-v17/) covers 8 entries and 93 proof records in each admission mode. Both modes passed 31 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
+[Earlier signed replay on 0.40](research/checked-v17/) covers 8 entries and 93 proof records in each admission mode. Both modes passed 31 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
 
-**[0.40 deployment replay](research/admission/)** · Each assurance mode rebuilt four signed transactions exactly. The seven deployed ELFs total 24,056 bytes.
+**[0.40 deployment replay](research/admission/)** · Each assurance mode rebuilt four signed transactions exactly. The archived deployment used 24,056 bytes for seven ELFs.
 
 An independent [Grand Translation](NOTICE.md) implementation of
 [ckb-devrel/ckb-proxy-locks at 38b7e1d](https://github.com/ckb-devrel/ckb-proxy-locks/tree/38b7e1df19828f2203c01b30340be26691b70d7a)
@@ -10,8 +10,8 @@ by Hanssen0, xcshuan, ashuralyk, Hanssen and fgh. Upstream has no
 repository-level license file at that revision. New code is [MIT](LICENSE).
 
 **Research status.** The original test passes with both implementations.
-All 101 local CKB-VM pairs agree on the verdict. Of 57 rejection pairs,
-48 have different exit codes. Production use and mainnet deployment
+All 101 local CKB-VM pairs agree on the numeric exit. Named errors
+restore the original codes for 48 previously mismatched rejections. Production use and mainnet deployment
 require separate review and authorization.
 
 ## Maintainer Invitation

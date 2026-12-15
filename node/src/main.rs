@@ -217,12 +217,11 @@ impl Trial<'_> {
         let mut wrong = unsigned.clone();
         wrong["outputs_data"][0] = json!("0x11");
         let code = |i: usize| self.hashes[self.programs[i]].as_str();
-        let failed = |i: usize| if self.programs[i] < 7 { 6 } else { 5 };
         vec![
             ("missing signature", unsigned.clone(), "Inputs[0].Lock", SECP, -2),
-            ("early", early, "Inputs[6].Lock", code(5), failed(5)),
-            ("retained type", retained, "Inputs[4].Lock", code(3), failed(3)),
-            ("missing output type", absent, "Inputs[3].Lock", code(2), failed(2)),
+            ("early", early, "Inputs[6].Lock", code(5), 6),
+            ("retained type", retained, "Inputs[4].Lock", code(3), 6),
+            ("missing output type", absent, "Inputs[3].Lock", code(2), 6),
             ("changed data", wrong, "Outputs[0].Type", code(6), 6),
         ]
     }
